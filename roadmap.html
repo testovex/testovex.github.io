@@ -236,7 +236,7 @@
 
     <details class="faq-item">
       <summary>Does the app I'm testing need to be reachable over the internet?</summary>
-      <p>For running tests, yes. The Chrome recorder runs in your browser, so it captures tests on any app you can open — including internal, staging, VPN-only, or localhost sites. But test runs execute on Testovex's cloud servers, which reach your app over the public internet. So a VPN-only or private app records fine, but the run can't reach it — point runs at an internet-reachable URL (e.g. a public staging environment). For internal-only apps, Enterprise self-hosted execution runs tests inside your own network.</p>
+      <p>Not always. By default, test runs execute on Testovex's cloud servers, which reach your app over the public internet, so a public staging URL works out of the box. The Chrome recorder runs in your browser, so you can record tests on any app you can open, including internal, VPN-only or localhost sites. For apps the internet can't reach, use <b>Private Runners</b> (beta, by invitation; Team, Business and Enterprise): a small container you run inside your own network. It connects out to Testovex over HTTPS only, so there are no inbound ports and no VPN, and the browser runs inside your network. Results, screenshots and videos still appear in Testovex. Enterprise plans can also use self-hosted execution.</p>
     </details>
     <details class="faq-item">
       <summary>Is my test data and credentials secure?</summary>
