@@ -904,6 +904,8 @@
   .gen-list li b { color: rgba(255,255,255,0.92); font-weight: 600; }
   .gen-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
   .gen-card.wide { grid-column: 1 / -1; }
+  .gen-section .lp-features-header .lp-sec-sub { max-width: 1040px; }
+  #more-coverage .lp-features-header .lp-sec-sub { max-width: 1040px; }
   .gen-flow { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
   .gen-flow span { font-size: 12px; font-weight: 700; color: #C7D2FE; padding: 5px 12px; border-radius: 100px; background: rgba(99,102,241,0.14); border: 1px solid rgba(129,140,248,0.3); }
   .gen-three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 18px; margin-bottom: 16px; }
