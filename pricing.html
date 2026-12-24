@@ -116,14 +116,8 @@
     .pn-cta h3 { font-size: 24px; margin-bottom: 8px; } .pn-cta p { color: rgba(255,255,255,0.6); margin-bottom: 20px; }
     @media (max-width: 860px) { .pn-inner { padding: 0 16px; } }
   </style>
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9PG67C1FXD"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-9PG67C1FXD');
-  </script>
+  <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
+  <script src="/assets/consent.js?v=2" defer></script>
 </head>
 <body>
 
@@ -415,6 +409,7 @@
 <tr><th scope="row">Components and version history</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">CI/CD (CLI and API) and milestones</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">Run alerts: Slack, Teams, webhook<span class="cm-note">Told when a run fails and when it is green again, with the failed tests and likely cause. One channel is one Slack channel, one Teams channel or one webhook address; messages are not limited.</span></th><td class="cm-t">1 channel</td><td class="cm-t">3 channels</td><td class="cm-t">10 channels</td><td class="cm-t">Unlimited</td></tr>
+<tr><th scope="row">Quality checks: accessibility, performance, visual regression<span class="cm-note">Automated accessibility checks, performance budgets and screenshot comparison with approvable baselines. Free during the beta.</span></th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">API Testing<span class="cm-note">Import curl, Postman and OpenAPI; UI and API steps in one test.</span></th><td class="cm-t">+$29 / mo</td><td class="cm-t">Included</td><td class="cm-t">Included</td><td class="cm-t">Included</td></tr>
 <tr><th scope="row">Private Runners<span class="cm-note">Run tests inside your own network. Outbound HTTPS only. Extra runners +$79 / mo.</span></th><td class="cm-t">Not available</td><td class="cm-t">Optional +$99 / mo</td><td class="cm-t">2 included</td><td class="cm-t">Included</td></tr>
 <tr class="cm-group"><th colspan="5">Support and onboarding</th></tr>
