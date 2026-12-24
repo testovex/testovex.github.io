@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coverage — Testovex</title>
-  <meta name="description" content="Generate UI and API tests from a URL, a user story, curl, Postman or OpenAPI, and run one test against many data sets. No code." />
+  <meta name="description" content="Generate UI and API tests from a URL, a user story, curl, Postman or OpenAPI. Add accessibility, performance and visual checks in the same test case, and run one test against many data sets. No code." />
 
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type"        content="website" />
@@ -98,6 +98,7 @@
         <a href="/coverage#g-ui" role="menuitem"><b>No-code UI journeys</b><span>Record, generate or build browser flows</span></a>
         <a href="/coverage#g-api" role="menuitem"><b>No-code API checks</b><span>curl, Postman or OpenAPI in, tests out</span></a>
         <a href="/coverage#g-mix" role="menuitem"><b>Full-stack journeys</b><span>UI + API in one test case</span></a>
+        <a href="/coverage#g-quality" role="menuitem"><b>Quality checks</b><span>Accessibility, performance, visual</span></a>
         <a href="/coverage#f-data" role="menuitem"><b>Data-driven runs</b><span>One flow, many rows: CSV, Excel, JSON or generated</span></a>
         <a href="/coverage#f-blueprint" role="menuitem"><b>AI scenarios from requirements</b><span>Blueprint: AI drafts automation from a user story</span></a>
         <a href="/coverage#f-url" role="menuitem"><b>AI from any URL</b><span>Paste a page, AI drafts wider coverage</span></a>
@@ -164,6 +165,7 @@
     <a href="/coverage#g-ui">No-code UI journeys</a>
     <a href="/coverage#g-api">No-code API checks</a>
     <a href="/coverage#g-mix">Full-stack journeys</a>
+    <a href="/coverage#g-quality">Quality checks</a>
     <a href="/coverage#f-data">Data-driven runs</a>
     <a href="/coverage#f-blueprint">AI scenarios from requirements</a>
     <a href="/coverage#f-url">AI from any URL</a>
@@ -200,9 +202,9 @@
 <section class="gen-section" id="generate">
   <div class="lp-container">
     <div class="lp-features-header lp-fade">
-      <div class="lp-sec-label">Generate Tests Your Way</div>
-      <div class="lp-sec-title">UI, API, or both in one test case.</div>
-      <p class="lp-sec-sub">Start from a page, a requirement, a curl command, a Postman collection or an OpenAPI file, or build it by hand in the test case builder. No code at any step, and every generated test is a draft you review and approve.</p>
+      <div class="lp-sec-label">5-in-1 test cases</div>
+      <div class="lp-sec-title">UI, API, accessibility, performance and visual checks in one test case.</div>
+      <p class="lp-sec-sub">One run and one report cover what usually takes five tools. Start from a page, a requirement, a curl command, a Postman collection or an OpenAPI file, or build it by hand in the test case builder. No code at any step, and every generated test is a draft you review and approve.</p>
     </div>
     <div class="gen-grid">
       <div class="gen-card lp-fade" id="g-ui">
@@ -242,6 +244,18 @@
         </ul>
         <div class="gp-box"><span class="k ui">UI</span>log in as {{user_email}}<br><span class="k api">API</span>GET /api/orders (same session)<br><span class="k api">API</span>assert $.items[0].status = "paid"<br><span class="k ui">UI</span>assert "Order confirmed" visible <span class="ok">✓</span></div>
         <div class="gen-tags"><span class="lp-ftag teal">Hybrid tests</span><span class="lp-ftag gray">Add-on · free in beta</span></div>
+      </div>
+      <div class="gen-card wide lp-fade" id="g-quality">
+        <div class="gen-head"><div class="gen-icon">✅</div><h3>No-code quality checks, in the same test case</h3></div>
+        <p class="gen-lead">Add three more kinds of check to any UI or API test. They run in the same run and show in the same report.</p>
+        <div class="gen-flow"><span>Web</span><span>API</span><span>Accessibility</span><span>Performance</span><span>Visual</span></div>
+        <div class="gen-three">
+          <div><h4>Accessibility</h4><p>Automated axe-core checks on a page or one element. The test fails at the impact level you choose, with the rule and the exact elements listed. Owners and admins also get an org-wide Accessibility view with CSV export and a printable report.</p></div>
+          <div><h4>Performance budgets</h4><p>Optional budgets for page load, first and largest paint, transfer size and request count, with the measured value next to each budget. Single-page browser timing, not load testing.</p></div>
+          <div><h4>Visual regression</h4><p>Compares a screenshot with an approved baseline, on Testovex runners and on your own private runners. A difference above your threshold fails the test and shows the baseline, the new image and a diff. Mask areas that change on every load, and approve real changes in one click.</p></div>
+        </div>
+        <div class="gp-box"><span class="k ui">UI</span>log in as {{user_email}}<br><span class="k api">API</span>GET /api/orders, assert status = 200<br><span class="k a11y">A11Y</span>no serious issues on the orders page<br><span class="k perf">PERF</span>load under 3000 ms, 60 requests at most<br><span class="k vis">VIS</span>orders page matches its baseline <span class="ok">✓</span></div>
+        <div class="gen-tags"><span class="lp-ftag teal">Accessibility</span><span class="lp-ftag blue">Performance</span><span class="lp-ftag blue">Visual regression</span><span class="lp-ftag gray">Free in beta</span></div>
       </div>
     </div>
     <p class="gen-note lp-fade">AI features use your own AI provider key, so your data stays under your account. Generated tests always arrive as drafts. Your QA reviews, runs and approves them before they count.</p>
