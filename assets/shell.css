@@ -1,0 +1,57 @@
+/* Testovex shared header and footer. Every rule is scoped to .nx-head / .nx-foot so pages that still use site.css are not affected.
+   Colours: dark by default (inner pages); the homepage sets <html data-theme="light|dark">. */
+.nx-head,.nx-foot{
+  --nx-bg:#0B1020; --nx-nav:rgba(11,16,32,.86); --nx-text:#E8EBF7; --nx-muted:#A2ABC8; --nx-faint:#7882A3;
+  --nx-line:rgba(255,255,255,.09); --nx-line2:rgba(255,255,255,.2); --nx-link:#A5B4FC; --nx-chip:rgba(99,102,241,.16);
+  --nx-btn:#4F46E5; --nx-btn-h:#5B54F0; --nx-font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  font-family:var(--nx-font);-webkit-font-smoothing:antialiased;
+}
+html[data-theme="light"] .nx-head,html[data-theme="light"] .nx-foot{
+  --nx-bg:#FFFFFF; --nx-nav:rgba(255,255,255,.9); --nx-text:#0F172A; --nx-muted:#51607B; --nx-faint:#7B879F;
+  --nx-line:#E6E9F2; --nx-line2:#CBD2E1; --nx-link:#4338CA; --nx-chip:#EEF2FF; --nx-btn:#4F46E5; --nx-btn-h:#4338CA;
+}
+.nx-head *,.nx-foot *{box-sizing:border-box}
+.nx-head{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--nx-nav);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--nx-line);color:var(--nx-text);line-height:1.5;font-size:16px}
+.nx-in{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:32px;height:68px}
+.nx-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--nx-text);font-weight:700;font-size:19px;letter-spacing:-.02em}
+.nx-brand b{font-weight:700}.nx-brand b i{font-style:normal;color:var(--nx-link)}
+.nx-links{display:flex;gap:4px;list-style:none;margin:0 auto 0 8px;padding:0}
+.nx-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--nx-muted);font-size:14.5px;font-weight:500;transition:color .15s,background .15s}
+.nx-links a:hover,.nx-links a[aria-current="page"]{color:var(--nx-text);background:var(--nx-chip)}
+.nx-acts{display:flex;align-items:center;gap:10px}
+.nx-btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:10px;padding:10px 16px;font:600 14.5px var(--nx-font);text-decoration:none;cursor:pointer;white-space:nowrap}
+.nx-btn.pri{background:var(--nx-btn);color:#fff}.nx-btn.pri:hover{background:var(--nx-btn-h)}
+.nx-btn.lnk{color:var(--nx-muted);font-weight:500;padding:8px 10px;background:transparent}.nx-btn.lnk:hover{color:var(--nx-text)}
+.nx-theme{display:none;width:38px;height:38px;border-radius:10px;border:1px solid var(--nx-line2);background:transparent;color:var(--nx-text);cursor:pointer;align-items:center;justify-content:center}
+.nx-theme:hover{background:var(--nx-chip)}
+.nx-theme.on{display:inline-flex}
+.nx-menu{display:none;background:transparent;border:1px solid var(--nx-line2);color:var(--nx-text);border-radius:8px;padding:8px 10px;font:600 13px var(--nx-font);cursor:pointer}
+.nx-head :focus-visible,.nx-foot :focus-visible{outline:2px solid #818CF8;outline-offset:2px}
+
+.nx-foot{background:var(--nx-bg);color:var(--nx-muted);border-top:1px solid var(--nx-line);padding:56px 0 40px;font-size:14.5px;line-height:1.6;position:relative;z-index:2}
+.nx-fin{max-width:1160px;margin:0 auto;padding:0 24px}
+.nx-fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.nx-fgrid h4{margin:0 0 14px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--nx-faint);font-weight:600}
+.nx-fgrid a{display:block;text-decoration:none;color:var(--nx-muted);padding:4px 0}.nx-fgrid a:hover{color:var(--nx-text)}
+.nx-fgrid p{max-width:300px;margin:14px 0 0}
+.nx-fbrand{display:inline-block!important;padding:0!important;color:var(--nx-text)!important;font-weight:700;font-size:19px;letter-spacing:-.02em}.nx-fbrand i{font-style:normal;color:var(--nx-link)}
+.nx-legal{margin-top:40px;padding-top:22px;border-top:1px solid var(--nx-line);font-size:13px;color:var(--nx-faint);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.nx-legal a{color:inherit;text-decoration:none}.nx-legal a:hover{color:var(--nx-text)}
+
+@media (max-width:1080px){
+  .nx-links{display:none}.nx-menu{display:block}.nx-in{gap:12px}.nx-acts{margin-left:auto}
+  .nx-head.open .nx-links{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;padding:12px 24px 18px;background:var(--nx-bg);border-bottom:1px solid var(--nx-line);margin:0}
+}
+@media (max-width:980px){.nx-fgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+  .nx-acts .lnk{display:none}.nx-acts .pri{padding:9px 13px;font-size:13.5px}
+  .nx-fgrid{grid-template-columns:1fr}
+}
+.nx-links .mob{display:none}
+@media (max-width:1080px){.nx-links .mob{display:block}}
+/* Pages that still load site.css style the bare "footer" element (flex, 56px high); reset that for the shared footer. */
+footer.nx-foot{display:block;height:auto;padding:56px 0 40px;gap:0;align-items:stretch;justify-content:flex-start;flex-direction:row;background:var(--nx-bg)}
+
+/* Header: keep "Contact us" only where there is room; it is also in the mobile menu and the footer */
+.nx-links a{white-space:nowrap}
+@media(max-width:1180px){.nx-acts a.lnk[href^="mailto:"]{display:none}}

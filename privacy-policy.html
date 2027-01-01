@@ -1,192 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('tvx_theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.setAttribute('data-theme-switch','')})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Testovex</title>
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="description" content="How Testovex collects, uses, and protects your information." />
+  <link rel="canonical" href="https://testovex.com/privacy-policy" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Testovex" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://testovex.com/privacy-policy" />
+  <meta property="og:title" content="Privacy Policy — Testovex" />
+  <meta property="og:description" content="How Testovex collects, uses, and protects your information." />
+  <meta property="og:image" content="https://testovex.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Testovex" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@testovex" />
+  <meta name="twitter:title" content="Privacy Policy — Testovex" />
+  <meta name="twitter:description" content="How Testovex collects, uses, and protects your information." />
+  <meta name="twitter:image" content="https://testovex.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Testovex" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://testovex.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://testovex.com/privacy-policy"}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-    html, body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: #0F172A;
-      color: #CBD5E1;
-      line-height: 1.7;
-      font-size: 15px;
-    }
-
-    /* ── Nav ── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      height: 60px;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0 32px;
-      background: rgba(15,23,42,0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255,255,255,0.07);
-    }
-    .nav-logo {
-      display: flex; align-items: center; gap: 10px;
-      text-decoration: none;
-    }
-    .nav-logo-icon {
-      width: 34px; height: 34px;
-      background: white;
-      border-radius: 8px;
-      display: flex; align-items: center; justify-content: center;
-      padding: 3px; flex-shrink: 0;
-    }
-    .nav-logo-text {
-      font-size: 17px; font-weight: 800; color: #fff;
-      letter-spacing: -0.3px;
-    }
-    .nav-logo-text span { color: #818CF8; }
-    .nav-links { display: flex; gap: 24px; }
-    .nav-links a {
-      color: rgba(255,255,255,0.55); font-size: 13px;
-      text-decoration: none; transition: color 0.2s;
-    }
-    .nav-links a:hover { color: #fff; }
-
-    /* ── Page ── */
-    body { padding-top: 60px; }
-
-    .page-header {
-      background: linear-gradient(180deg, #1E293B 0%, #0F172A 100%);
-      border-bottom: 1px solid rgba(255,255,255,0.07);
-      padding: 56px 32px 40px;
-      text-align: center;
-    }
-    .page-header .badge {
-      display: inline-block;
-      background: rgba(79,70,229,0.18);
-      color: #818CF8;
-      font-size: 11px; font-weight: 600;
-      letter-spacing: 0.08em; text-transform: uppercase;
-      padding: 4px 12px; border-radius: 20px;
-      border: 1px solid rgba(79,70,229,0.3);
-      margin-bottom: 16px;
-    }
-    .page-header h1 {
-      font-size: 36px; font-weight: 700;
-      color: #fff; letter-spacing: -0.5px;
-      margin-bottom: 12px;
-    }
-    .page-header p {
-      color: rgba(255,255,255,0.45);
-      font-size: 14px;
-    }
-
-    /* ── Content ── */
-    .content {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 56px 32px 96px;
-    }
-
-    .section { margin-bottom: 48px; }
-
-    h2 {
-      font-size: 18px; font-weight: 600;
-      color: #F1F5F9;
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-    }
-
-    p { margin-bottom: 14px; color: #94A3B8; }
-
-    ul {
-      margin: 12px 0 14px 20px;
-      color: #94A3B8;
-    }
-    ul li { margin-bottom: 8px; }
-
-    a { color: #818CF8; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    .highlight-box {
-      background: rgba(79,70,229,0.08);
-      border: 1px solid rgba(79,70,229,0.2);
-      border-radius: 10px;
-      padding: 18px 22px;
-      margin-bottom: 14px;
-      color: #A5B4FC;
-      font-size: 14px;
-    }
-
-    .last-updated {
-      display: inline-block;
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 6px;
-      padding: 6px 14px;
-      font-size: 12px;
-      color: rgba(255,255,255,0.4);
-      margin-bottom: 40px;
-    }
-
-    /* ── Footer ── */
-    footer {
-      border-top: 1px solid rgba(255,255,255,0.07);
-      padding: 32px;
-      text-align: center;
-      color: rgba(255,255,255,0.3);
-      font-size: 13px;
-    }
-    footer a { color: rgba(255,255,255,0.4); }
-    footer a:hover { color: #fff; }
-  </style>
-  <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/shell.css?v=4" />
+  <link rel="stylesheet" href="/assets/home.css?v=22" />
+  <link rel="stylesheet" href="/assets/pages.css?v=7" />
   <script src="/assets/consent.js?v=2" defer></script>
 </head>
-<body>
-
-<!-- Nav -->
-<nav>
-  <a href="https://testovex.com" class="nav-logo">
-    <div class="nav-logo-icon">
-      <svg width="28" height="28" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0F172A"/>
-            <stop offset="100%" stop-color="#1A3FAA"/>
-          </linearGradient>
-        </defs>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#sg)"/>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/>
-        <rect x="125" y="87" width="150" height="50" fill="white"/>
-        <rect x="175" y="137" width="50" height="105" fill="white"/>
-        <circle cx="200" cy="284" r="16" fill="#10B981"/>
-        <polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+<body class="pg">
+<header class="nx-head" id="nxHead">
+  <div class="nx-in">
+    <a class="nx-brand" href="/" aria-label="Testovex home"><svg width="30" height="30" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="nxsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1A3FAA"/></linearGradient></defs><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#nxsg)"/><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/><rect x="125" y="87" width="150" height="50" fill="white"/><rect x="175" y="137" width="50" height="105" fill="white"/><circle cx="200" cy="284" r="16" fill="#10B981"/><polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Testo<i>vex</i></b></a>
+    <ul class="nx-links" id="nxLinks">
+      <li><a href="/platform">Platform</a></li>
+      <li><a href="/coverage">Coverage</a></li>
+      <li><a href="/agents">Agents</a></li>
+      <li><a href="/leaders">For Leaders</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/roadmap">Roadmap &amp; FAQ</a></li>
+      <li class="mob"><a href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a></li>
+      <li class="mob"><a href="https://app.testovex.com/login">Log in</a></li>
+    </ul>
+    <div class="nx-acts">
+      <button class="nx-theme" id="nxTheme" type="button" aria-label="Switch theme"></button>
+      <a class="nx-btn lnk" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
+      <a class="nx-btn lnk" href="https://app.testovex.com/login">Log in</a>
+      <a class="nx-btn pri" href="/#join">Get early access</a>
     </div>
-    <span class="nav-logo-text">Testo<span>vex</span></span>
-  </a>
-  <div class="nav-links">
-    <a href="https://testovex.com">Home</a>
-    <a href="terms-of-use.html">Terms of Use</a>
-    <a href="mailto:hello@testovex.com">Contact</a>
+    <button class="nx-menu" id="nxMenu" type="button" aria-expanded="false" aria-controls="nxLinks">Menu</button>
   </div>
-</nav>
-
-<!-- Header -->
-<div class="page-header">
-  <div class="badge">Legal</div>
+</header>
+<main>
+<section class="ph"><div class="wrap">
+  <span class="eyebrow"><i></i> Legal</span>
   <h1>Privacy Policy</h1>
-  <p>How Testovex collects, uses, and protects your information</p>
-</div>
+  <p class="lede">How Testovex collects, uses, and protects your information</p></div></section>
 
 <!-- Content -->
-<div class="content">
+<div class="wrap legal"><div class="content">
 
-  <span class="last-updated">Last updated: December 24, 2026</span>
+  <span class="last-updated">Last updated: January 1, 2027</span>
 
   <div class="highlight-box">
     Testovex is currently in beta. This Privacy Policy applies to all users of the Testovex platform, including beta participants, and will be updated as the product evolves.
@@ -200,13 +90,13 @@
   <div class="section">
     <h2>2. Information We Collect</h2>
     <p>We collect the following types of information:</p>
-    <p><strong style="color:#E2E8F0;">Account Information</strong></p>
+    <p><strong>Account Information</strong></p>
     <ul>
       <li>Name and email address when you register or join the waitlist</li>
       <li>Organisation name and role</li>
       <li>Password (stored as a secure hash — never in plain text)</li>
     </ul>
-    <p><strong style="color:#E2E8F0;">Usage Data</strong></p>
+    <p><strong>Usage Data</strong></p>
     <ul>
       <li>Test cases, test suites, and test objects you create within the platform</li>
       <li>Test run results, screenshots, videos, and trace files generated during runs</li>
@@ -215,25 +105,35 @@
       <li>Pages visited and features used within the application</li>
       <li>Website and application usage measured with Google Analytics (see sections 5 and 6): pages visited, approximate location, device, browser and how you arrived. We do not send your test content, credentials or run results to Google Analytics.</li>
     </ul>
-    <p><strong style="color:#E2E8F0;">Browser Extension Data</strong></p>
+    <p><strong>Browser Extension Data</strong></p>
     <p>Testovex publishes multiple Chrome extensions. Data handling differs between them:</p>
-    <p><strong style="color:#E2E8F0;">Testovex Recorder</strong></p>
+    <p><strong>Testovex Recorder</strong></p>
     <ul>
       <li>Captures user interactions (clicks, typing, navigation) on websites you choose to test.</li>
       <li>This data is sent only to your Testovex account and is not used for any other purpose.</li>
       <li>The extension does not capture data from websites when recording is not actively enabled.</li>
     </ul>
-    <p><strong style="color:#E2E8F0;">PROD Guard</strong></p>
+    <p><strong>PROD Guard</strong></p>
     <ul>
       <li>Inspects only the URL of tabs you visit, against rules you configure locally in the extension's settings.</li>
       <li>PROD Guard does not read page content, does not collect any personal information, and does not transmit any data to Testovex servers or any third party.</li>
       <li>User rules and settings are stored locally via chrome.storage.sync — this syncs across the user's own Chrome instances via their Google account only, and is never accessible to Testovex.</li>
       <li>PROD Guard does not require a Testovex account and works fully offline.</li>
     </ul>
-    <p><strong style="color:#E2E8F0;">Communications</strong></p>
+    <p><strong>Communications</strong></p>
     <ul>
       <li>Emails you send to hello@testovex.com</li>
       <li>Feedback or support requests submitted within the platform</li>
+    </ul>
+    <p><strong>Live Demo</strong></p>
+    <p>You can try Testovex through our live demo without signing up. When you start a demo session:</p>
+    <ul>
+      <li>We create a temporary demo account with a placeholder address. We do not ask for your name or email, and you do not need to create an organisation.</li>
+      <li>We run a Cloudflare Turnstile check to tell people from automated traffic. Cloudflare processes technical signals from your browser for this purpose, under its own privacy policy.</li>
+      <li>We store a one-way hash of your IP address (not the address itself) to apply daily session limits and prevent abuse. We do not use it to identify you.</li>
+      <li>A session token is kept in your browser so the demo works while you use it. It is not used for marketing or advertising.</li>
+      <li>Anything you type in the demo, such as feedback, or any tests you run, is stored as part of your temporary session. Please do not enter personal, confidential or real customer data in the demo.</li>
+      <li>The demo runs against a sample application, not your own systems.</li>
     </ul>
   </div>
 
@@ -268,10 +168,10 @@
     <h2>5. Data Sharing</h2>
     <p>We do not sell, rent, or trade your personal information. We may share your data in the following limited circumstances:</p>
     <ul>
-      <li><strong style="color:#E2E8F0;">Within your organisation:</strong> Data you create is visible to other members of your Testovex organisation as configured by your organisation admin.</li>
-      <li><strong style="color:#E2E8F0;">Service providers:</strong> We may use trusted third-party services to help operate the platform (e.g. email delivery, hosting). These providers are contractually required to protect your data.</li>
-      <li><strong style="color:#E2E8F0;">Analytics:</strong> We use Google Analytics, a service of Google LLC, on testovex.com and in the Testovex web application (app.testovex.com) to understand how the website and product are used. Google acts as a service provider and processes the usage data described in section 6 on our behalf under its own terms. Google may process this data in countries outside your own.</li>
-      <li><strong style="color:#E2E8F0;">Legal requirements:</strong> We may disclose your information if required to do so by law or in response to a valid legal request.</li>
+      <li><strong>Within your organisation:</strong> Data you create is visible to other members of your Testovex organisation as configured by your organisation admin.</li>
+      <li><strong>Service providers:</strong> We may use trusted third-party services to help operate the platform (e.g. email delivery, hosting). These providers are contractually required to protect your data.</li>
+      <li><strong>Analytics:</strong> We use Google Analytics, a service of Google LLC, on testovex.com and in the Testovex web application (app.testovex.com) to understand how the website and product are used. Google acts as a service provider and processes the usage data described in section 6 on our behalf under its own terms. Google may process this data in countries outside your own.</li>
+      <li><strong>Legal requirements:</strong> We may disclose your information if required to do so by law or in response to a valid legal request.</li>
     </ul>
   </div>
 
@@ -283,8 +183,9 @@
       <li>Remember your preferences</li>
       <li>Understand how users interact with our website and platform (analytics cookies, see below)</li>
     </ul>
-    <p><strong style="color:#E2E8F0;">Google Analytics.</strong> Google Analytics sets cookies (such as _ga) and collects usage data: the pages and screens you view, the time spent, your approximate location derived from your IP address, your device, browser and operating system, and the page or site that referred you. Google Analytics is switched off until you accept it in the cookie banner on our website and web application; if you reject it, no analytics cookie is set and nothing is sent to Google Analytics. We store your choice in a first-party cookie (tvx_consent) for 180 days, and you can change it at any time with the Cookie settings link. We use it only to understand and improve our website and product, not to advertise to you, and we do not send test content, passwords or run results to it. The data is processed by Google and subject to its privacy policy at policies.google.com/privacy.</p>
+    <p><strong>Google Analytics.</strong> Google Analytics sets cookies (such as _ga) and collects usage data: the pages and screens you view, the time spent, your approximate location derived from your IP address, your device, browser and operating system, and the page or site that referred you. Google Analytics is switched off until you accept it in the cookie banner on our website and web application; if you reject it, no analytics cookie is set and nothing is sent to Google Analytics. We store your choice in a first-party cookie (tvx_consent) for 180 days, and you can change it at any time with the Cookie settings link. We use it only to understand and improve our website and product, not to advertise to you, and we do not send test content, passwords or run results to it. The data is processed by Google and subject to its privacy policy at policies.google.com/privacy.</p>
     <p>You can withdraw consent at any time using the Cookie settings link. You can also opt out of Google Analytics by installing Google's browser add-on at tools.google.com/dlpage/gaoptout, by blocking analytics cookies in your browser settings, or by emailing hello@testovex.com. Rejecting or opting out does not affect your ability to use the platform.</p>
+    <p><strong>Videos.</strong> Some pages show Testovex product videos hosted on YouTube. A video is shown as a picture first, and nothing is loaded from YouTube until you click play. When you play one, it loads from YouTube's privacy-enhanced domain (youtube-nocookie.com), and YouTube, a service of Google LLC, may receive your IP address and set its own cookies under its own privacy policy. If you would rather not, each video has a link to watch it on YouTube directly.</p>
     <p>You can control cookies through your browser settings. Disabling cookies may affect your ability to use certain features of the platform.</p>
   </div>
 
@@ -292,17 +193,18 @@
     <h2>7. Data Retention</h2>
     <p>We retain your data for as long as your account is active. If you close your account, we will delete your personal data within 30 days, except where we are required to retain it for legal or compliance purposes.</p>
     <p>Test run artifacts (videos, screenshots, traces) are retained for 90 days and then automatically deleted unless you choose to archive them.</p>
+    <p><strong>Live demo data.</strong> Demo sessions are short and expire automatically. Temporary demo accounts, and the runs and feedback created in them, are deleted shortly after the session ends, generally within about a day. The hashed IP address used for session limits is kept for up to 2 days and then deleted. Demo activity is counted in aggregate, without personal details, to help us understand how the demo is used.</p>
   </div>
 
   <div class="section">
     <h2>8. Your Rights</h2>
     <p>You have the right to:</p>
     <ul>
-      <li><strong style="color:#E2E8F0;">Access:</strong> Request a copy of the personal data we hold about you</li>
-      <li><strong style="color:#E2E8F0;">Correction:</strong> Ask us to correct inaccurate or incomplete information</li>
-      <li><strong style="color:#E2E8F0;">Deletion:</strong> Request that we delete your account and associated data</li>
-      <li><strong style="color:#E2E8F0;">Opt-out:</strong> Unsubscribe from marketing communications at any time</li>
-      <li><strong style="color:#E2E8F0;">Portability:</strong> Request an export of your test data in a standard format</li>
+      <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+      <li><strong>Correction:</strong> Ask us to correct inaccurate or incomplete information</li>
+      <li><strong>Deletion:</strong> Request that we delete your account and associated data</li>
+      <li><strong>Opt-out:</strong> Unsubscribe from marketing communications at any time</li>
+      <li><strong>Portability:</strong> Request an export of your test data in a standard format</li>
     </ul>
     <p>To exercise any of these rights, email us at <a href="mailto:hello@testovex.com">hello@testovex.com</a>. We will respond within 30 days.</p>
   </div>
@@ -327,11 +229,25 @@
   </div>
 
 </div>
+</div>
+</main>
 
-<!-- Footer -->
-<footer>
-  <p>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved. &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms-of-use.html">Terms of Use</a> &nbsp;·&nbsp; <a href="mailto:hello@testovex.com">hello@testovex.com</a></p>
+<footer class="nx-foot">
+  <div class="nx-fin">
+    <div class="nx-fgrid">
+      <div>
+        <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
+        <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
+      </div>
+      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
+    </div>
+    <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
+  </div>
 </footer>
 
+<script src="/assets/shell.js?v=3" defer></script>
+<script src="/assets/chatbot.js?v=8" defer></script>
 </body>
 </html>
