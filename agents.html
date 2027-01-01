@@ -1,286 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('tvx_theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.setAttribute('data-theme-switch','')})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Agents — Testovex</title>
-  <meta name="description" content="Failure Triage, Self-Healing, Autofix, flaky test detection and Environment Doctor. Agents that explain every failure and help fix it." />
-
-  <!-- Open Graph / LinkedIn / Facebook -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://testovex.com/agents" />
-  <meta property="og:title"       content="Agents — Testovex" />
-  <meta property="og:description" content="Failure Triage, Self-Healing, Autofix, flaky test detection and Environment Doctor. Agents that explain every failure and help fix it." />
-  <meta property="og:image"       content="https://testovex.com/og-image.png" />
-  <meta property="og:image:width"  content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:site_name"   content="Testovex" />
-
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:site"        content="@testovex" />
-  <meta name="twitter:title"       content="Agents — Testovex" />
-  <meta name="twitter:description" content="Failure Triage, Self-Healing, Autofix, flaky test detection and Environment Doctor. Agents that explain every failure and help fix it." />
-  <meta name="twitter:image"       content="https://testovex.com/og-image.png" />
-
+  <meta name="description" content="Twelve Testovex agents from test authoring to release readiness: triage, self-healing, autofix, flaky detection and more. You choose which run." />
   <link rel="canonical" href="https://testovex.com/agents" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Testovex" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://testovex.com/agents" />
+  <meta property="og:title" content="Agents — Testovex" />
+  <meta property="og:description" content="Twelve Testovex agents from test authoring to release readiness: triage, self-healing, autofix, flaky detection and more. You choose which run." />
+  <meta property="og:image" content="https://testovex.com/assets/og/agents.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Testovex agents for the whole testing loop" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@testovex" />
+  <meta name="twitter:title" content="Agents — Testovex" />
+  <meta name="twitter:description" content="Twelve Testovex agents from test authoring to release readiness: triage, self-healing, autofix, flaky detection and more. You choose which run." />
+  <meta name="twitter:image" content="https://testovex.com/assets/og/agents.png" />
+  <meta name="twitter:image:alt" content="Testovex agents for the whole testing loop" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://testovex.com/"},{"@type":"ListItem","position":2,"name":"Agents","item":"https://testovex.com/agents"}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=46d84218" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/shell.css?v=4" />
+  <link rel="stylesheet" href="/assets/home.css?v=22" />
+  <link rel="stylesheet" href="/assets/pages.css?v=7" />
   <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
   <script src="/assets/consent.js?v=2" defer></script>
+  <script type="application/ld+json" data-vo>{"@context":"https://schema.org","@type":"VideoObject","name":"Testovex: Agent Inbox and Agents Live","description":"One inbox for what your agents need you to decide, and a live view of the pipeline for the latest run.","thumbnailUrl":"https://testovex.com/assets/video/agents.jpg","uploadDate":"2027-01-01","duration":"PT1M5S","embedUrl":"https://www.youtube.com/embed/hx2IcJnNZjk","contentUrl":"https://youtu.be/hx2IcJnNZjk"}</script>
 </head>
-<body>
-
-<!-- Background -->
-<div class="bg"></div>
-
-<nav>
-  <a class="nav-logo" href="/">
-    <div class="nav-logo-icon">
-      <svg width="28" height="28" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0F172A"/>
-            <stop offset="100%" stop-color="#1A3FAA"/>
-          </linearGradient>
-        </defs>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#sg)"/>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/>
-        <rect x="125" y="87" width="150" height="50" fill="white"/>
-        <rect x="175" y="137" width="50" height="105" fill="white"/>
-        <circle cx="200" cy="284" r="16" fill="#10B981"/>
-        <polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+<body class="pg">
+<header class="nx-head" id="nxHead">
+  <div class="nx-in">
+    <a class="nx-brand" href="/" aria-label="Testovex home"><svg width="30" height="30" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="nxsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1A3FAA"/></linearGradient></defs><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#nxsg)"/><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/><rect x="125" y="87" width="150" height="50" fill="white"/><rect x="175" y="137" width="50" height="105" fill="white"/><circle cx="200" cy="284" r="16" fill="#10B981"/><polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Testo<i>vex</i></b></a>
+    <ul class="nx-links" id="nxLinks">
+      <li><a href="/platform">Platform</a></li>
+      <li><a href="/coverage">Coverage</a></li>
+      <li><a href="/agents">Agents</a></li>
+      <li><a href="/leaders">For Leaders</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/roadmap">Roadmap &amp; FAQ</a></li>
+      <li class="mob"><a href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a></li>
+      <li class="mob"><a href="https://app.testovex.com/login">Log in</a></li>
+    </ul>
+    <div class="nx-acts">
+      <button class="nx-theme" id="nxTheme" type="button" aria-label="Switch theme"></button>
+      <a class="nx-btn lnk" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
+      <a class="nx-btn lnk" href="https://app.testovex.com/login">Log in</a>
+      <a class="nx-btn pri" href="#join">Get early access</a>
     </div>
-    <span class="nav-logo-name">Testo<span>vex</span></span>
-  </a>
-  <div class="lp-nav-links" id="lpNavLinks">
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/platform" aria-haspopup="true">Platform <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/#demo" role="menuitem"><b>See it in action</b><span>Watch a real test run, start to finish</span></a>
-        <a href="/platform#features" role="menuitem"><b>All features</b><span>Everything in the beta, at a glance</span></a>
-        <a href="/platform#recorder" role="menuitem"><b>Smart recorder</b><span>Click through your app, get a smart-locator test</span></a>
-        <a href="/platform#locator" role="menuitem"><b>Smart locator engine</b><span>9 strategies, tests survive UI change</span></a>
-        <a href="/platform#recording" role="menuitem"><b>Run diagnostics</b><span>Video, screenshots and traces</span></a>
-        <a href="/platform#collaboration" role="menuitem"><b>Version history</b><span>Rollback and project milestones</span></a>
-        <a href="/platform#cli" role="menuitem"><b>CLI &amp; CI/CD</b><span>Run from any pipeline</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn active" href="/agents" aria-haspopup="true">Agents <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/agents#agents" role="menuitem"><b>All agents</b><span>What runs on every test run</span></a>
-        <a href="/agents#a-author" role="menuitem"><b>Test Author</b><span>Tests from Jira stories and API specs</span></a>
-        <a href="/agents#a-autofix" role="menuitem"><b>Autofix</b><span>Apply, re-run, keep only if it passes</span></a>
-        <a href="/agents#a-heal" role="menuitem"><b>Self-Healing</b><span>A new locator proposed from the live page</span></a>
-        <a href="/agents#a-triage" role="menuitem"><b>Failure Triage</b><span>Why each test failed, sorted automatically</span></a>
-        <a href="/agents#a-bugs" role="menuitem"><b>Bug Reporter</b><span>Jira bugs drafted for your approval</span></a>
-        <a href="/agents#a-release" role="menuitem"><b>Release Readiness</b><span>A go/no-go for every project</span></a>
-        <a href="/agents#a-flaky" role="menuitem"><b>Flaky detection &amp; quarantine</b><span>Unreliable tests flagged, builds trusted</span></a>
-        <a href="/agents#a-inbox" role="menuitem"><b>Agent Inbox</b><span>Everything needing a human, in one place</span></a>
-        <a href="/agents#a-live" role="menuitem"><b>Agents Live</b><span>Watch the agents work on every run</span></a>
-        <a href="/agents#a-doctor" role="menuitem"><b>Environment Doctor</b><span>Checks your app is up before a run</span></a>
-        <a href="/agents#a-ask" role="menuitem"><b>Ask Your Tests</b><span>Plain-English questions about your tests</span></a>
-        <a href="/agents#a-time" role="menuitem"><b>Time Saved</b><span>Hours the agents gave back</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/coverage" aria-haspopup="true">Coverage <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/coverage#generate" role="menuitem"><b>Generate your way</b><span>UI, API or both: generate, record or build</span></a>
-        <a href="/coverage#g-ui" role="menuitem"><b>No-code UI journeys</b><span>Record, generate or build browser flows</span></a>
-        <a href="/coverage#g-api" role="menuitem"><b>No-code API checks</b><span>curl, Postman or OpenAPI in, tests out</span></a>
-        <a href="/coverage#g-mix" role="menuitem"><b>Full-stack journeys</b><span>UI + API in one test case</span></a>
-        <a href="/coverage#g-quality" role="menuitem"><b>Quality checks</b><span>Accessibility, performance, visual</span></a>
-        <a href="/coverage#f-data" role="menuitem"><b>Data-driven runs</b><span>One flow, many rows: CSV, Excel, JSON or generated</span></a>
-        <a href="/coverage#f-blueprint" role="menuitem"><b>AI scenarios from requirements</b><span>Blueprint: AI drafts automation from a user story</span></a>
-        <a href="/coverage#f-url" role="menuitem"><b>AI from any URL</b><span>Paste a page, AI drafts wider coverage</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/leaders" aria-haspopup="true">For Leaders <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/leaders#org-demo" role="menuitem"><b>Org dashboards</b><span>Release readiness, automation value, failures</span></a>
-        <a href="/leaders#f-library" role="menuitem"><b>Component library</b><span>One approved flow, shared by every project</span></a>
-        <a href="/leaders#security" role="menuitem"><b>Security &amp; governance</b><span>Isolation, roles and locked credentials</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/pricing" aria-haspopup="true">Pricing <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/pricing#pricing" role="menuitem"><b>Plans</b><span>Starter, Team, Business and Enterprise</span></a>
-        <a href="/pricing#roi" role="menuitem"><b>ROI calculator</b><span>What your QA team's time is worth</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/roadmap" aria-haspopup="true">Roadmap &amp; FAQ <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/roadmap#roadmap" role="menuitem"><b>Roadmap</b><span>What is coming after beta</span></a>
-        <a href="/roadmap#faq" role="menuitem"><b>FAQ</b><span>Questions QA leaders and security teams ask</span></a>
-        <a href="https://app.testovex.com/docs/steps/" role="menuitem"><b>Step reference</b><span>Every step type, with examples</span></a>
-        <a href="https://app.testovex.com/docs/cli/" role="menuitem"><b>CLI guide</b><span>Install, run, JUnit reports and CI tokens</span></a>
-      </div>
-    </div>
+    <button class="nx-menu" id="nxMenu" type="button" aria-expanded="false" aria-controls="nxLinks">Menu</button>
   </div>
-  <div class="nav-actions">
-    <a class="nav-login" href="https://app.testovex.com/login">Log in</a>
-    <a class="nav-btn nav-contact" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    <a class="nav-btn nav-cta" href="#beta">Get started <span aria-hidden="true">→</span></a>
-    <button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="lpMobile">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <div class="lp-mobile" id="lpMobile" hidden>
-    <div class="lp-m-group">Platform</div>
-    <a href="/#demo">See it in action</a>
-    <a href="/platform#features">All features</a>
-    <a href="/platform#recorder">Smart recorder</a>
-    <a href="/platform#locator">Smart locator engine</a>
-    <a href="/platform#recording">Run diagnostics</a>
-    <a href="/platform#collaboration">Version history</a>
-    <a href="/platform#cli">CLI &amp; CI/CD</a>
-    <div class="lp-m-group">Agents</div>
-    <a href="/agents#agents">All agents</a>
-    <a href="/agents#a-author">Test Author</a>
-    <a href="/agents#a-autofix">Autofix</a>
-    <a href="/agents#a-heal">Self-Healing</a>
-    <a href="/agents#a-triage">Failure Triage</a>
-    <a href="/agents#a-bugs">Bug Reporter</a>
-    <a href="/agents#a-release">Release Readiness</a>
-    <a href="/agents#a-flaky">Flaky detection &amp; quarantine</a>
-    <a href="/agents#a-inbox">Agent Inbox</a>
-    <a href="/agents#a-live">Agents Live</a>
-    <a href="/agents#a-doctor">Environment Doctor</a>
-    <a href="/agents#a-ask">Ask Your Tests</a>
-    <a href="/agents#a-time">Time Saved</a>
-    <div class="lp-m-group">Coverage</div>
-    <a href="/coverage#generate">Generate your way</a>
-    <a href="/coverage#g-ui">No-code UI journeys</a>
-    <a href="/coverage#g-api">No-code API checks</a>
-    <a href="/coverage#g-mix">Full-stack journeys</a>
-    <a href="/coverage#g-quality">Quality checks</a>
-    <a href="/coverage#f-data">Data-driven runs</a>
-    <a href="/coverage#f-blueprint">AI scenarios from requirements</a>
-    <a href="/coverage#f-url">AI from any URL</a>
-    <div class="lp-m-group">For Leaders</div>
-    <a href="/leaders#org-demo">Org dashboards</a>
-    <a href="/leaders#f-library">Component library</a>
-    <a href="/leaders#security">Security &amp; governance</a>
-    <div class="lp-m-group">More</div>
-    <a href="/pricing#pricing">Pricing</a>
-    <a href="/pricing#roi">ROI calculator</a>
-    <a href="/roadmap#roadmap">Roadmap</a>
-    <a href="/roadmap#faq">FAQ</a>
-    <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-    <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-    <div class="lp-m-actions">
-      <a class="nav-btn nav-cta" href="#beta">Get started →</a>
-      <a class="lp-m-login" href="https://app.testovex.com/login">Log in</a>
-      <a class="lp-m-login" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    </div>
-  </div>
-</nav>
+</header>
 
 <main>
-<section class="pg-hero">
-  <div class="pg-crumb"><a href="/">Home</a> / Agents</div>
-  <h1>Agents for the whole testing loop.</h1>
-  <p>A full team of agents, from drafting tests to the release go/no-go. Most are rule-based and predictable. Test Author, Ask Your Tests and Failure Triage summaries use your own AI key.</p>
-  <div class="pg-actions">
-    <a class="pg-btn primary" href="#beta">Get early access →</a>
-    <a class="pg-btn ghost" href="#agents">Meet the agents</a>
+<section class="ph"><div class="wrap"><span class="eyebrow"><i></i> Agents</span><h1>Agents for the <em>whole testing loop.</em></h1><p class="lede">Twelve agents cover the loop from drafting tests to the release go/no-go. Most are rule-based and predictable. Test Author, Ask Your Tests and Failure Triage summaries use your own AI key.</p><div class="acts"><a class="btn btn-primary btn-lg" href="#join">Get early access</a><a class="btn btn-ghost btn-lg" href="#agents">See the agents</a></div><div class="chips"><span class="chip">Nothing runs without your say-so</span><span class="chip">Switch agents off any time</span><span class="chip">Your AI key, your data</span></div></div></section><section id="agents"><div class="wrap"><div class="hd" style="margin-top:0px;margin-bottom:24px"><div class="kicker">Create</div></div><div class="g3"><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z M2 2l7.6 7.6"/></svg></span><h3>Test Author</h3><p>Drafts test cases from your Jira stories and from API specs (OpenAPI, Postman, curl), and keeps coverage in step with what is in production. Each test is linked to its story and release, a changed story drafts only the new tests, and duplicates are caught. Uses your own AI key.</p><div class="tag">Coverage that keeps up</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><h3>Ask Your Tests</h3><p>Ask questions about your tests in plain English: which failed most this week, what has not run in 30 days, what is slow. Answers come only from your own organisation's data, across all your projects, using your own AI key, with daily limits per user and org.</p><div class="tag">Plain-English answers</div></div></div><div class="hd" style="margin-top:56px;margin-bottom:24px"><div class="kicker">Run</div></div><div class="g3"><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>Environment Doctor</h3><p>Before a run starts, Testovex checks that your app's URL is reachable. If the environment is down you are warned (or the run is blocked, your choice per org or project) instead of getting a wall of false failures. You can always choose Run anyway.</p><div class="tag">No more false failures</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></span><h3>Agents Live</h3><p>A pipeline view for every run that shows each agent's stage as it happens: triage, healing, autofix, flaky detection and environment check, with a clear status and reason for each step, including when an agent skips.</p><div class="tag">No black box</div></div></div><div class="hd" style="margin-top:56px;margin-bottom:24px"><div class="kicker">Understand and fix</div></div><div class="g3"><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z M21 21l-4.35-4.35"/></svg></span><h3>Failure Triage</h3><p>Every failed run is sorted automatically: a real product bug, a changed element, a timing problem or an environment issue. You see the likely cause and next step on the run, with an optional plain-English summary from your own AI key.</p><div class="tag">Know why it failed</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><h3>Self-Healing</h3><p>When a locator breaks, Testovex looks at the live page, finds the element that best matches and proposes a replacement with a confidence score. You apply it in one click, or undo it just as fast. Nothing changes until you say so.</p><div class="tag">Suggest, never surprise</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 4v6h-6 M1 20v-6h6 M3.51 9a9 9 0 0 1 14.85-3.36L23 10 M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></span><h3>Autofix</h3><p>Switch a project from Suggestion to Autofix mode and Testovex applies the fix, re-runs the test and keeps it only if it passes. If it still fails, the change is undone automatically. Set at org level, override per project.</p><div class="tag">Fix, verify, keep or undo</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 8v4 M12 16h.01"/></svg></span><h3>Flaky Test Detection and Quarantine</h3><p>Tests that pass and fail on the same code are scored and flagged, so one unreliable test stops blocking every release. Quarantine them while you fix the cause and keep your pass rate honest.</p><div class="tag">Trust your pass rate</div></div></div><div class="hd" style="margin-top:56px;margin-bottom:24px"><div class="kicker">Decide and report</div></div><div class="g3"><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 8v4 M12 16h.01"/></svg></span><h3>Bug Reporter</h3><p>When a failure looks like a real product bug, it drafts the Jira ticket: the failing step, the error and a link to the run with its video and trace. You review and approve before anything is sent. Jira credentials are stored encrypted, per project.</p><div class="tag">Failed test to Jira bug</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z M4 22v-7"/></svg></span><h3>Release Readiness</h3><p>A go or no-go for every project: ready, at risk or not ready, based on recent pass rates and whether the latest run passed. The rule is shown on the page, and at-risk projects land in the Agent Inbox.</p><div class="tag">Know before release day</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2 M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></span><h3>Agent Inbox</h3><p>One place for everything the agents need a person to look at: locator fixes to approve, tests drafted for review, bug drafts to send, release warnings and coverage flags. A badge in the sidebar shows when something is waiting.</p><div class="tag">One inbox, not twelve tabs</div></div><div class="tile "><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 6v6l4 2"/></svg></span><h3>Time Saved</h3><p>See the engineering time the agents gave back. Every kept Autofix and every applied heal is counted once, so you can show what the automation is worth.</p><div class="tag">Measured, not guessed</div></div></div><p class="note"><b>You stay in control.</b> Agents can be switched off for the whole organisation with one setting. When off, nothing runs and the agent screens disappear. Drafted tests and bugs count only after a person approves them. Which agents you get depends on your plan: Starter 4, Team 9, Business and Enterprise all 12. New agents ship to beta users first.</p></div></section><section class="alt"><div class="wrap"><div class="frow"><div class="txt"><div class="kicker">Agent Inbox</div><h3>Everything that needs a decision, in one place</h3><p>Approve a locator fix, review a drafted test, send a bug to Jira or act on a release warning without hunting through runs.</p><ul><li>Items leave the list when resolved, here or on the run.</li><li>Filter by agent or project.</li><li>A badge in the sidebar shows when something is waiting.</li></ul></div><div><div class="frame"><div class="bar"><i></i><i></i><i></i><b>agent inbox</b></div><img src="/assets/home/agent-inbox.webp" width="1800" height="812" loading="lazy" alt="Agent Inbox listing a proposed locator fix, a flaky test and a drafted Jira bug for review" /></div><p class="cap">Product screenshot with demo data.</p></div></div><div class="frow flip"><div class="txt"><div class="kicker">Agents Live</div><h3>Watch each agent work on a run, step by step</h3><p>Every run shows the agents in order, with what each one did and why. Amber means a person should look.</p><ul><li>Test run, triage, self-healing, autofix, flaky detection, bug reporting and release readiness in one strip.</li><li>Each card shows its status and the reason, including when an agent skips.</li></ul></div><div><div class="frame"><div class="bar"><i></i><i></i><i></i><b>agents live</b></div><img src="/assets/home/agents-live.webp" width="1800" height="812" loading="lazy" alt="Agents Live pipeline showing each agent stage for a run" /></div><p class="cap">Product screenshot with demo data.</p></div></div></div></section>
+<section class="vsec " id="watch"><div class="wrap"><div class="hd"><div class="kicker">Watch it work</div><h2 class="sec-h">Agents across the testing loop</h2><p class="sec-p">See the Agent Inbox and Agents Live, where you decide what needs you and follow the latest run.</p></div><div class="vgrid n1"><figure class="vcard big"><button class="vid" type="button" data-yt="hx2IcJnNZjk" data-title="Testovex: Agent Inbox and Agents Live" aria-label="Play video: Agent Inbox and Agents Live"><img src="/assets/video/agents.jpg" alt="" width="1280" height="720" loading="lazy" /><span class="play" aria-hidden="true"></span><span class="dur">1:05</span></button><figcaption><b>Agent Inbox and Agents Live</b><span>One inbox for what your agents need you to decide, and a live view of the pipeline for the latest run.</span><a href="https://youtu.be/hx2IcJnNZjk" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure></div><p class="cap">Product videos use demo data.</p></div></section>
+<section class="cta" id="join">
+  <div class="wrap">
+    <div class="kicker">Limited beta access</div>
+    <h2 class="sec-h">Bring your QA organisation onto one platform</h2>
+    <p class="sec-p">Join the waitlist. Beta is free, and early members get direct access to the founder.</p>
+    <form class="wl" data-join novalidate>
+      <label class="sr" for="jemail">Work email</label>
+      <input id="jemail" type="email" placeholder="Work email" autocomplete="email" required />
+      <button class="btn btn-primary" type="submit">Get early access</button>
+    </form>
+    <p class="ok" data-join-ok role="status"></p>
+    <p class="hint">No credit card required. By joining you agree to our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-of-use">Terms of Use</a>. Unsubscribe any time.</p>
   </div>
 </section>
-
-<section class="lp-agents" id="agents">
-  <div class="lp-container">
-    <div class="lp-features-header lp-fade">
-      <div class="lp-sec-label">Agents</div>
-      <div class="lp-sec-title">From writing the test to shipping the release, the agents have it covered.</div>
-      <p class="lp-sec-sub">A full team of agents covers the loop from writing tests to shipping the release. They run inside the platform you already use, with no extra setup and no separate tool.</p>
-    </div>
-    <div class="lp-feature-grid">
-      <div class="lp-feature-card lp-fade" id="a-author"><div class="lp-feature-icon" style="background:rgba(99,102,241,0.15)">📝</div><h3>Test Author</h3><p>Drafts test cases from your Jira stories and from API specs (OpenAPI, Postman, curl), and keeps coverage in step with what is in production. Each test is linked to its story and release, a changed story drafts only the new tests, tests are flagged for review when a story leaves a version, and duplicates are caught. Drafts use your own AI key and nothing counts until a person approves it.</p><span class="lp-ftag blue">Live · Coverage That Keeps Up</span></div>
-      <div class="lp-feature-card lp-fade" id="a-autofix"><div class="lp-feature-icon" style="background:rgba(245,158,11,0.12)">🛠️</div><h3>Autofix</h3><p>Switch a project from Suggestion to Autofix mode and Testovex applies the fix, re-runs the test, and keeps it only if it passes. If it still fails, the change is undone automatically. Set at org level, override per project.</p><span class="lp-ftag blue">Live · Fix, Verify, Keep or Undo</span></div>
-      <div class="lp-feature-card lp-fade" id="a-heal"><div class="lp-feature-icon" style="background:rgba(16,185,129,0.12)">🩹</div><h3>Self-Healing</h3><p>When a locator breaks, Testovex looks at the live page, finds the element that best matches, and proposes a replacement with a confidence score. You apply it in one click, or undo it just as fast. Nothing changes until you say so.</p><span class="lp-ftag teal">Live · Suggest, Never Surprise</span></div>
-      <div class="lp-feature-card lp-fade" id="a-triage"><div class="lp-feature-icon" style="background:rgba(99,102,241,0.15)">🔎</div><h3>Failure Triage</h3><p>Every failed run is sorted automatically: a real product bug, a changed element, a timing problem, or an environment issue. You see the likely cause and the next step on the run itself, with an optional plain-English summary from your own AI key.</p><span class="lp-ftag blue">Live · Know Why It Failed</span></div>
-      <div class="lp-feature-card lp-fade" id="a-bugs"><div class="lp-feature-icon" style="background:rgba(245,158,11,0.12)">🐞</div><h3>Bug Reporter</h3><p>When a failure looks like a real product bug, it drafts the Jira ticket for you: the failing step, the error, and a link to the run with its video and trace. You review and approve before anything is sent. Jira credentials are stored encrypted, per project.</p><span class="lp-ftag blue">Live · Failed Test to Jira Bug</span></div>
-      <div class="lp-feature-card lp-fade" id="a-release"><div class="lp-feature-icon" style="background:rgba(16,185,129,0.12)">🚦</div><h3>Release Readiness</h3><p>A go or no-go for every project: ready, at risk or not ready, based on recent pass rates and whether the latest run passed. The rule is shown on the page, leaders see every project on one list, and at-risk projects land in the Agent Inbox.</p><span class="lp-ftag teal">Live · Know Before Release Day</span></div>
-      <div class="lp-feature-card lp-fade" id="a-flaky"><div class="lp-feature-icon" style="background:rgba(139,92,246,0.15)">🎲</div><h3>Flaky Test Detection &amp; Quarantine</h3><p>Tests that pass and fail on the same code are scored and flagged, so one unreliable test stops blocking every release. Quarantine them while you fix the cause, and keep your pass rate honest.</p><span class="lp-ftag blue">Live · Trust Your Pass Rate</span></div>
-      <div class="lp-feature-card lp-fade" id="a-inbox"><div class="lp-feature-icon" style="background:rgba(99,102,241,0.15)">📥</div><h3>Agent Inbox</h3><p>One place for everything the agents need a person to look at: locator fixes to approve, tests drafted for review, bug drafts to send, release warnings and coverage flags. A badge in the sidebar shows when something is waiting.</p><span class="lp-ftag blue">Live · One Inbox, Not Twelve Tabs</span></div>
-      <div class="lp-feature-card lp-fade" id="a-live"><div class="lp-feature-icon" style="background:rgba(139,92,246,0.15)">📡</div><h3>Agents Live</h3><p>A pipeline view for every run showing each agent's stage as it happens: triage, healing, autofix, flaky detection and environment check, with a clear status and reason for each step, including when an agent skips. Updates live while agents are working.</p><span class="lp-ftag blue">Live · No Black Box</span></div>
-      <div class="lp-feature-card lp-fade" id="a-doctor"><div class="lp-feature-icon" style="background:rgba(16,185,129,0.12)">🩺</div><h3>Environment Doctor</h3><p>Before a run starts, Testovex checks that your app&rsquo;s URL is actually reachable. If the environment is down, you are warned (or the run is blocked, your choice per org or project) instead of getting a wall of false failures. You can always choose Run anyway.</p><span class="lp-ftag teal">Live · No More False Failures</span></div>
-      <div class="lp-feature-card lp-fade" id="a-ask"><div class="lp-feature-icon" style="background:rgba(16,185,129,0.12)">💬</div><h3>Ask Your Tests</h3><p>Ask questions about your tests in plain English: which tests failed most this week, what has not run in 30 days, what is slow. Answers come only from your own organization's data, across all your projects, using your own AI key, with daily limits per user and org.</p><span class="lp-ftag teal">Live · Plain-English Answers</span></div>
-      <div class="lp-feature-card lp-fade" id="a-time"><div class="lp-feature-icon" style="background:rgba(255,255,255,0.06)">⏱️</div><h3>Time Saved</h3><p>See the engineering time the agents gave back: every kept Autofix and every applied heal is counted once, so you can show what the automation is worth.</p><span class="lp-ftag gray">Live · Measured, Not Guessed</span></div>
-      <div class="lp-feature-card lp-fade" id="a-control"><div class="lp-feature-icon" style="background:rgba(16,185,129,0.12)">🔒</div><h3>You Stay in Control</h3><p>Agents can be switched off for the whole organization with one setting; when off, nothing runs and the agent screens disappear. Your AI key, your data, and strict separation between organizations.</p><span class="lp-ftag teal">Org-Level Switch</span></div>
-    </div>
-    <p class="lp-agent-note">New agents ship to beta users first.</p>
-  </div>
-</section>
-
-<section class="cta-section" id="beta">
-  <div class="section-eyebrow" style="margin-bottom:12px;">Limited beta access</div>
-  <h2 class="cta-title">Ready to transform your QA team?</h2>
-  <p class="cta-sub">Join the waitlist and be among the first to experience enterprise test automation done right.</p>
-
-  <form class="cta-form" id="ctaForm">
-    <input type="email" id="ctaEmailInput" placeholder="Enter your work email" required autocomplete="email" />
-    <button type="submit">Get Early Access →</button>
-  </form>
-  <p class="cta-note">Free during beta · No credit card required · Unsubscribe anytime</p>
-
-  <div class="cta-success" id="ctaSuccess" style="margin-top: 12px;">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
-    You're on the list! We'll review and send your invite soon.
-  </div>
-</section>
-
-
 </main>
 
-<footer class="site-footer">
-  <div class="sf-inner">
-    <div class="sf-brand">
-      <a class="sf-logo" href="/">Testo<span>vex</span></a>
-      <p>No-code, Playwright-backed test automation for ACOE teams. Record, run and fix tests, with agents that explain every failure.</p>
-      <div class="socials">
-        <a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a>
+<footer class="nx-foot">
+  <div class="nx-fin">
+    <div class="nx-fgrid">
+      <div>
+        <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
+        <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
       </div>
+      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
     </div>
-    <div class="sf-col">
-      <h5>Product</h5>
-      <a href="/platform">Platform</a>
-      <a href="/agents">Agents</a>
-      <a href="/coverage">Coverage</a>
-      <a href="/leaders">For Leaders</a>
-    </div>
-    <div class="sf-col">
-      <h5>Company</h5>
-      <a href="/pricing">Pricing</a>
-      <a href="/roadmap">Roadmap &amp; FAQ</a>
-      <a href="mailto:hello@testovex.com">Contact us</a>
-      <a href="#beta">Join the beta</a>
-    </div>
-    <div class="sf-col">
-      <h5>Resources</h5>
-      <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-      <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-      <a href="/privacy-policy">Privacy Policy</a>
-      <a href="/terms-of-use">Terms of Use</a>
-    </div>
+    <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
   </div>
-  <div class="sf-bottom">© 2026 Puneet Kamboj · Testovex. All rights reserved. · <a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
 </footer>
 
-<script src="assets/site.js?v=9c671626" defer></script>
-<script src="/assets/chatbot.js?v=6" defer></script>
+<script src="/assets/shell.js?v=3" defer></script>
+<script src="/assets/join.js?v=1" defer></script>
+<script src="/assets/chatbot.js?v=8" defer></script>
 </body>
 </html>

@@ -1,645 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('tvx_theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.setAttribute('data-theme-switch','')})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Testovex — Enterprise Test Automation for ACOE Teams</title>
-  <meta name="description" content="Enterprise test automation platform. No-code, Playwright-backed, built for ACOE teams. Now in beta — free while we're in beta. Request access." />
-
-  <!-- Open Graph / LinkedIn / Facebook -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://testovex.com" />
-  <meta property="og:title"       content="Testovex — Enterprise Test Automation for ACOE Teams" />
-  <meta property="og:description" content="Enterprise test automation platform. No-code, Playwright-backed, built for ACOE teams. Now in beta — free while we're in beta. Request access." />
-  <meta property="og:image"       content="https://testovex.com/og-image.png" />
-  <meta property="og:image:width"  content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:site_name"   content="Testovex" />
-
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:site"        content="@testovex" />
-  <meta name="twitter:title"       content="Testovex — Enterprise Test Automation for ACOE Teams" />
-  <meta name="twitter:description" content="Enterprise test automation platform. No-code, Playwright-backed, built for ACOE teams. Now in beta — free while we're in beta. Request access." />
-  <meta name="twitter:image"       content="https://testovex.com/og-image.png" />
-
+  <title>Testovex — No-Code Enterprise Test Automation for ACOE Teams</title>
+  <meta name="description" content="Testovex is no-code test automation for ACOE teams: record or generate tests, run them on real browsers, and use agents from authoring to release readiness. Free in beta." />
   <link rel="canonical" href="https://testovex.com" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Testovex" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://testovex.com" />
+  <meta property="og:title" content="Testovex — No-Code Enterprise Test Automation for ACOE Teams" />
+  <meta property="og:description" content="Testovex is no-code test automation for ACOE teams: record or generate tests, run them on real browsers, and use agents from authoring to release readiness. Free in beta." />
+  <meta property="og:image" content="https://testovex.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Testovex: enterprise test automation without the scripting" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@testovex" />
+  <meta name="twitter:title" content="Testovex — No-Code Enterprise Test Automation for ACOE Teams" />
+  <meta name="twitter:description" content="Testovex is no-code test automation for ACOE teams: record or generate tests, run them on real browsers, and use agents from authoring to release readiness. Free in beta." />
+  <meta name="twitter:image" content="https://testovex.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Testovex: enterprise test automation without the scripting" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://testovex.com/#org","name":"Testovex","url":"https://testovex.com","logo":"https://testovex.com/apple-touch-icon.png","email":"hello@testovex.com","sameAs":["https://linkedin.com/company/testovex","https://youtube.com/@testovex"]},
+    {"@type":"WebSite","@id":"https://testovex.com/#site","url":"https://testovex.com","name":"Testovex","publisher":{"@id":"https://testovex.com/#org"}},
+    {"@type":"SoftwareApplication","name":"Testovex","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://testovex.com","description":"No-code enterprise test automation for ACOE teams: UI, API, accessibility, performance and visual checks in one test, with agents from test authoring to release readiness.","publisher":{"@id":"https://testovex.com/#org"}}
+  ]}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=46d84218" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/shell.css?v=4" />
+  <link rel="stylesheet" href="/assets/home.css?v=22" />
   <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
   <script src="/assets/consent.js?v=2" defer></script>
+  <script type="application/ld+json" data-vo>{"@context":"https://schema.org","@type":"VideoObject","name":"Testovex: Run a Test and Read the Results","description":"Pick a suite, choose a variable profile, start the run and watch it step by step.","thumbnailUrl":"https://testovex.com/assets/video/run-a-test.jpg","uploadDate":"2027-01-01","duration":"PT0M58S","embedUrl":"https://www.youtube.com/embed/yBbBKvvfwhQ","contentUrl":"https://youtu.be/yBbBKvvfwhQ"}</script>
 </head>
-<body>
-
-<!-- Background -->
-<div class="bg"></div>
-
-<nav>
-  <a class="nav-logo" href="/">
-    <div class="nav-logo-icon">
-      <svg width="28" height="28" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0F172A"/>
-            <stop offset="100%" stop-color="#1A3FAA"/>
-          </linearGradient>
-        </defs>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#sg)"/>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/>
-        <rect x="125" y="87" width="150" height="50" fill="white"/>
-        <rect x="175" y="137" width="50" height="105" fill="white"/>
-        <circle cx="200" cy="284" r="16" fill="#10B981"/>
-        <polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+<body class="nx-home">
+<header class="nx-head" id="nxHead">
+  <div class="nx-in">
+    <a class="nx-brand" href="/" aria-label="Testovex home"><svg width="30" height="30" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="nxsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1A3FAA"/></linearGradient></defs><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#nxsg)"/><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/><rect x="125" y="87" width="150" height="50" fill="white"/><rect x="175" y="137" width="50" height="105" fill="white"/><circle cx="200" cy="284" r="16" fill="#10B981"/><polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Testo<i>vex</i></b></a>
+    <ul class="nx-links" id="nxLinks">
+      <li><a href="/platform">Platform</a></li>
+      <li><a href="/coverage">Coverage</a></li>
+      <li><a href="/agents">Agents</a></li>
+      <li><a href="/leaders">For Leaders</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/roadmap">Roadmap &amp; FAQ</a></li>
+      <li class="mob"><a href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a></li>
+      <li class="mob"><a href="https://app.testovex.com/login">Log in</a></li>
+    </ul>
+    <div class="nx-acts">
+      <button class="nx-theme" id="nxTheme" type="button" aria-label="Switch theme"></button>
+      <a class="nx-btn lnk" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
+      <a class="nx-btn lnk" href="https://app.testovex.com/login">Log in</a>
+      <a class="nx-btn pri" href="#join">Get early access</a>
     </div>
-    <span class="nav-logo-name">Testo<span>vex</span></span>
-  </a>
-  <div class="lp-nav-links" id="lpNavLinks">
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/platform" aria-haspopup="true">Platform <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/#demo" role="menuitem"><b>See it in action</b><span>Watch a real test run, start to finish</span></a>
-        <a href="/platform#features" role="menuitem"><b>All features</b><span>Everything in the beta, at a glance</span></a>
-        <a href="/platform#recorder" role="menuitem"><b>Smart recorder</b><span>Click through your app, get a smart-locator test</span></a>
-        <a href="/platform#locator" role="menuitem"><b>Smart locator engine</b><span>9 strategies, tests survive UI change</span></a>
-        <a href="/platform#recording" role="menuitem"><b>Run diagnostics</b><span>Video, screenshots and traces</span></a>
-        <a href="/platform#collaboration" role="menuitem"><b>Version history</b><span>Rollback and project milestones</span></a>
-        <a href="/platform#cli" role="menuitem"><b>CLI &amp; CI/CD</b><span>Run from any pipeline</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/agents" aria-haspopup="true">Agents <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/agents#agents" role="menuitem"><b>All agents</b><span>What runs on every test run</span></a>
-        <a href="/agents#a-author" role="menuitem"><b>Test Author</b><span>Tests from Jira stories and API specs</span></a>
-        <a href="/agents#a-autofix" role="menuitem"><b>Autofix</b><span>Apply, re-run, keep only if it passes</span></a>
-        <a href="/agents#a-heal" role="menuitem"><b>Self-Healing</b><span>A new locator proposed from the live page</span></a>
-        <a href="/agents#a-triage" role="menuitem"><b>Failure Triage</b><span>Why each test failed, sorted automatically</span></a>
-        <a href="/agents#a-bugs" role="menuitem"><b>Bug Reporter</b><span>Jira bugs drafted for your approval</span></a>
-        <a href="/agents#a-release" role="menuitem"><b>Release Readiness</b><span>A go/no-go for every project</span></a>
-        <a href="/agents#a-flaky" role="menuitem"><b>Flaky detection &amp; quarantine</b><span>Unreliable tests flagged, builds trusted</span></a>
-        <a href="/agents#a-inbox" role="menuitem"><b>Agent Inbox</b><span>Everything needing a human, in one place</span></a>
-        <a href="/agents#a-live" role="menuitem"><b>Agents Live</b><span>Watch the agents work on every run</span></a>
-        <a href="/agents#a-doctor" role="menuitem"><b>Environment Doctor</b><span>Checks your app is up before a run</span></a>
-        <a href="/agents#a-ask" role="menuitem"><b>Ask Your Tests</b><span>Plain-English questions about your tests</span></a>
-        <a href="/agents#a-time" role="menuitem"><b>Time Saved</b><span>Hours the agents gave back</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/coverage" aria-haspopup="true">Coverage <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/coverage#generate" role="menuitem"><b>Generate your way</b><span>UI, API or both: generate, record or build</span></a>
-        <a href="/coverage#g-ui" role="menuitem"><b>No-code UI journeys</b><span>Record, generate or build browser flows</span></a>
-        <a href="/coverage#g-api" role="menuitem"><b>No-code API checks</b><span>curl, Postman or OpenAPI in, tests out</span></a>
-        <a href="/coverage#g-mix" role="menuitem"><b>Full-stack journeys</b><span>UI + API in one test case</span></a>
-        <a href="/coverage#g-quality" role="menuitem"><b>Quality checks</b><span>Accessibility, performance, visual</span></a>
-        <a href="/coverage#f-data" role="menuitem"><b>Data-driven runs</b><span>One flow, many rows: CSV, Excel, JSON or generated</span></a>
-        <a href="/coverage#f-blueprint" role="menuitem"><b>AI scenarios from requirements</b><span>Blueprint: AI drafts automation from a user story</span></a>
-        <a href="/coverage#f-url" role="menuitem"><b>AI from any URL</b><span>Paste a page, AI drafts wider coverage</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/leaders" aria-haspopup="true">For Leaders <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/leaders#org-demo" role="menuitem"><b>Org dashboards</b><span>Release readiness, automation value, failures</span></a>
-        <a href="/leaders#f-library" role="menuitem"><b>Component library</b><span>One approved flow, shared by every project</span></a>
-        <a href="/leaders#security" role="menuitem"><b>Security &amp; governance</b><span>Isolation, roles and locked credentials</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/pricing" aria-haspopup="true">Pricing <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/pricing#pricing" role="menuitem"><b>Plans</b><span>Starter, Team, Business and Enterprise</span></a>
-        <a href="/pricing#roi" role="menuitem"><b>ROI calculator</b><span>What your QA team's time is worth</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/roadmap" aria-haspopup="true">Roadmap &amp; FAQ <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/roadmap#roadmap" role="menuitem"><b>Roadmap</b><span>What is coming after beta</span></a>
-        <a href="/roadmap#faq" role="menuitem"><b>FAQ</b><span>Questions QA leaders and security teams ask</span></a>
-        <a href="https://app.testovex.com/docs/steps/" role="menuitem"><b>Step reference</b><span>Every step type, with examples</span></a>
-        <a href="https://app.testovex.com/docs/cli/" role="menuitem"><b>CLI guide</b><span>Install, run, JUnit reports and CI tokens</span></a>
-      </div>
-    </div>
+    <button class="nx-menu" id="nxMenu" type="button" aria-expanded="false" aria-controls="nxLinks">Menu</button>
   </div>
-  <div class="nav-actions">
-    <a class="nav-login" href="https://app.testovex.com/login">Log in</a>
-    <a class="nav-btn nav-contact" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    <a class="nav-btn nav-cta" href="#beta">Get started <span aria-hidden="true">→</span></a>
-    <button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="lpMobile">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <div class="lp-mobile" id="lpMobile" hidden>
-    <div class="lp-m-group">Platform</div>
-    <a href="/#demo">See it in action</a>
-    <a href="/platform#features">All features</a>
-    <a href="/platform#recorder">Smart recorder</a>
-    <a href="/platform#locator">Smart locator engine</a>
-    <a href="/platform#recording">Run diagnostics</a>
-    <a href="/platform#collaboration">Version history</a>
-    <a href="/platform#cli">CLI &amp; CI/CD</a>
-    <div class="lp-m-group">Agents</div>
-    <a href="/agents#agents">All agents</a>
-    <a href="/agents#a-author">Test Author</a>
-    <a href="/agents#a-autofix">Autofix</a>
-    <a href="/agents#a-heal">Self-Healing</a>
-    <a href="/agents#a-triage">Failure Triage</a>
-    <a href="/agents#a-bugs">Bug Reporter</a>
-    <a href="/agents#a-release">Release Readiness</a>
-    <a href="/agents#a-flaky">Flaky detection &amp; quarantine</a>
-    <a href="/agents#a-inbox">Agent Inbox</a>
-    <a href="/agents#a-live">Agents Live</a>
-    <a href="/agents#a-doctor">Environment Doctor</a>
-    <a href="/agents#a-ask">Ask Your Tests</a>
-    <a href="/agents#a-time">Time Saved</a>
-    <div class="lp-m-group">Coverage</div>
-    <a href="/coverage#generate">Generate your way</a>
-    <a href="/coverage#g-ui">No-code UI journeys</a>
-    <a href="/coverage#g-api">No-code API checks</a>
-    <a href="/coverage#g-mix">Full-stack journeys</a>
-    <a href="/coverage#g-quality">Quality checks</a>
-    <a href="/coverage#f-data">Data-driven runs</a>
-    <a href="/coverage#f-blueprint">AI scenarios from requirements</a>
-    <a href="/coverage#f-url">AI from any URL</a>
-    <div class="lp-m-group">For Leaders</div>
-    <a href="/leaders#org-demo">Org dashboards</a>
-    <a href="/leaders#f-library">Component library</a>
-    <a href="/leaders#security">Security &amp; governance</a>
-    <div class="lp-m-group">More</div>
-    <a href="/pricing#pricing">Pricing</a>
-    <a href="/pricing#roi">ROI calculator</a>
-    <a href="/roadmap#roadmap">Roadmap</a>
-    <a href="/roadmap#faq">FAQ</a>
-    <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-    <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-    <div class="lp-m-actions">
-      <a class="nav-btn nav-cta" href="#beta">Get started →</a>
-      <a class="lp-m-login" href="https://app.testovex.com/login">Log in</a>
-      <a class="lp-m-login" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    </div>
-  </div>
-</nav>
+</header>
 
 <main>
-<section class="hero">
-
-  <!-- Left: headline + form -->
-  <div class="hero-left">
-
-    <div class="status">
-      <span class="status-dot"></span>
-      Beta is live — request your access
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <span class="eyebrow"><i></i> Beta is live. Free while we are in beta</span>
+    <h1>Enterprise test automation, <em>without the scripting.</em></h1>
+    <p class="lede">One no-code test for UI, API, accessibility, performance and visual checks, with agents from authoring to release readiness. Built for ACOE teams.</p>
+    <form class="wl" id="joinForm" novalidate>
+      <label class="sr" for="email1">Work email</label>
+      <input id="email1" type="email" placeholder="Work email" autocomplete="email" required />
+      <button class="btn btn-primary" type="submit">Get early access</button>
+    </form>
+    <p class="ok" id="joinOk" role="status"></p>
+    <p class="hint">No credit card required. Invites go out in order.</p>
+    <div class="hero-stats">
+      <div class="stat"><b>5-in-1</b><span>UI, API, accessibility, performance and visual in one test, one report</span></div>
+      <div class="stat"><b>12 Agents</b><span>From drafting tests to the release go/no-go. You choose which run</span></div>
+      <div class="stat"><b>Private Runners</b><span>Test apps behind your firewall. Outbound only, no VPN</span></div>
+      <div class="stat"><b>Built-in alerts</b><span>Know the moment a run fails: Slack, Teams, email or any webhook</span></div>
+      <div class="stat"><b>Org Library</b><span>Build a component once, reuse it everywhere, with admin approval</span></div>
     </div>
-
-    <h1>
-      Enterprise Test<br/>
-      Automation,<br/>
-      <span class="muted">Built for</span> <span class="accent">ACOE Teams</span>
-    </h1>
-
-    <!-- Social proof -->
-    <div class="social-proof">
-      <div class="sp-avatars">
-        <div class="sp-avatar" style="background:#4F46E5">PK</div>
-        <div class="sp-avatar" style="background:#0891B2">AJ</div>
-        <div class="sp-avatar" style="background:#059669">SR</div>
-        <div class="sp-avatar" style="background:#7C3AED">MN</div>
-      </div>
-      <span class="sp-text">Joined by <strong>QA leaders & ACOE heads</strong> across enterprises</span>
-    </div>
-
-    <p class="sub">
-      <strong>No-code · Playwright-backed · Built for ACOE.</strong><br/>
-      One platform to build, manage and run tests —<br/>without writing a line of code.
-    </p>
-
-    <!-- Beta perks -->
-    <div class="beta-perks">
-      <span class="perk">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        Free during beta
-      </span>
-      <span class="perk">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        Shape the roadmap
-      </span>
-      <span class="perk">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        Direct founder access
-      </span>
-    </div>
-
-    <div class="form-wrap">
-      <div class="form-label">Get early access</div>
-      <form class="form" id="waitlistForm">
-        <span class="form-icon">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        </span>
-        <input type="email" id="emailInput" placeholder="Enter your work email" required autocomplete="email" />
-        <button type="submit">Get Early Access →</button>
-      </form>
-      <p class="form-note">No spam · Unsubscribe anytime · Free during beta</p>
-      <p style="font-size:11px;color:rgba(255,255,255,0.25);margin-top:8px;text-align:center;">
-        By joining you agree to our <a href="/privacy-policy" style="color:rgba(255,255,255,0.4);text-decoration:underline;">Privacy Policy</a> and <a href="/terms-of-use" style="color:rgba(255,255,255,0.4);text-decoration:underline;">Terms of Use</a>.
-      </p>
-    </div>
-
-    <div class="urgency">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      Join the waitlist now — invites go out in order, first come, first served
-    </div>
-
-    <!-- Waitlist spot counter — count is pulled live from GET /api/waitlist/count -->
-    <div class="spot-counter" id="spotCounter">
-      <div class="spot-counter-top">
-        <div class="spot-counter-label">
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          First-phase beta · <span id="spotsRemainingLabel"></span> spots remaining
-        </div>
-        <div class="spot-counter-nums"><strong id="joinedCount"></strong> of <strong id="totalCount"></strong> spots claimed</div>
-      </div>
-      <div class="spot-bar-bg">
-        <div class="spot-bar-fill" id="spotBarFill"></div>
-      </div>
-      <div class="spot-counter-bottom">
-        <div class="spot-joined"><strong id="joinedCountBottom"></strong> QA leaders already on the list</div>
-        <div class="spot-remaining" id="spotRemaining"></div>
+    <div class="frame-wrap">
+      <div class="frame">
+        <div class="bar"><i></i><i></i><i></i><b>app.testovex.com / org dashboard</b></div>
+        <img src="/assets/home/org-dashboard.webp" width="1800" height="812" alt="Testovex executive scorecard showing pass rate, runs, hours avoided and release readiness by project" fetchpriority="high" />
       </div>
     </div>
-
-    <div class="success-msg" id="successMsg">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
-      You're on the list! We'll review and send your invite soon.
-    </div>
-    <div class="success-msg" id="alreadyMsg" style="background:rgba(99,102,241,0.1);border-color:rgba(99,102,241,0.3);color:#C7D2FE;">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
-      This email is already on the waitlist!
-    </div>
-
   </div>
-
-  <!-- Divider -->
-  <div class="col-divider"></div>
-
-  <!-- Right: feature grid -->
-  <div class="hero-right">
-    <p class="features-label">Watch a test run</p>
-    <div class="lr-card" id="lrCard" aria-label="Animated example of a UI plus API test running">
-      <div class="lr-bar">
-        <div class="lr-dots"><i></i><i></i><i></i></div>
-        <div class="lr-title">Checkout flow <span>· UI + API · Chromium</span></div>
-        <span class="lr-chip" id="lrChip">Running</span>
-      </div>
-      <div class="lr-progress"><i id="lrProg"></i></div>
-      <ul class="lr-steps" id="lrSteps"></ul>
-      <div class="lr-foot"><span class="lr-sum" id="lrSum">Running step by step</span><span>Illustrative example · no code written</span></div>
-    </div>
-    <details class="feat-more">
-      <summary><span class="fm-open">See everything included in the beta (44 features) ▾</span><span class="fm-close">Hide the full feature list ▴</span></summary>
-    <div class="feature-grid">
-      <div class="feat"><span class="feat-icon">📐</span><span class="feat-content"><span class="feat-label">Blueprint Shift-Left</span><span class="feat-desc">Test cases from a requirement, before the app is built</span></span></div>
-      <div class="feat"><span class="feat-icon">🔗</span><span class="feat-content"><span class="feat-label">Generate from URL</span><span class="feat-desc">Paste a page, get a full test suite in minutes</span></span></div>
-      <div class="feat"><span class="feat-icon">🔌</span><span class="feat-content"><span class="feat-label">API Testing</span><span class="feat-desc">Import curl, Postman or OpenAPI. No code</span></span></div>
-      <div class="feat"><span class="feat-icon">🔀</span><span class="feat-content"><span class="feat-label">UI + API in One Test</span><span class="feat-desc">Web and API steps in the same test case</span></span></div>
-      <div class="feat"><span class="feat-icon">🎯</span><span class="feat-content"><span class="feat-label">Smart Locator Engine</span><span class="feat-desc">9 strategies, 95%+ success rate</span></span></div>
-      <div class="feat"><span class="feat-icon">🎬</span><span class="feat-content"><span class="feat-label">Browser Recorder</span><span class="feat-desc">Click to test case in minutes</span></span></div>
-      <div class="feat"><span class="feat-icon">🌑</span><span class="feat-content"><span class="feat-label">Shadow DOM Support</span><span class="feat-desc">Records &amp; runs inside web components</span></span></div>
-      <div class="feat"><span class="feat-icon">🖼️</span><span class="feat-content"><span class="feat-label">iframe Recording</span><span class="feat-desc">Captures clicks inside same-origin frames</span></span></div>
-      <div class="feat"><span class="feat-icon">🌊</span><span class="feat-content"><span class="feat-label">Control Flow Engine</span><span class="feat-desc">Loops, if/else, break — no code</span></span></div>
-      <div class="feat"><span class="feat-icon">🏗️</span><span class="feat-content"><span class="feat-label">Reusable Components</span><span class="feat-desc">Write once, use across all tests</span></span></div>
-      <div class="feat"><span class="feat-icon">🏛️</span><span class="feat-content"><span class="feat-label">Org Component Library</span><span class="feat-desc">Shared flows across every project</span></span></div>
-      <div class="feat"><span class="feat-icon">✅</span><span class="feat-content"><span class="feat-label">Admin-Approved Sharing</span><span class="feat-desc">Editors submit, org admins approve</span></span></div>
-      <div class="feat"><span class="feat-icon">🔢</span><span class="feat-content"><span class="feat-label">Versioned Components</span><span class="feat-desc">Teams run published versions only</span></span></div>
-      <div class="feat"><span class="feat-icon">🔍</span><span class="feat-content"><span class="feat-label">Impact Preview</span><span class="feat-desc">See affected tests before approving</span></span></div>
-      <div class="feat"><span class="feat-icon">📊</span><span class="feat-content"><span class="feat-label">Analytics &amp; Reports</span><span class="feat-desc">7/14/30/90-day cross-org views</span></span></div>
-      <div class="feat"><span class="feat-icon">🧭</span><span class="feat-content"><span class="feat-label">Executive Scorecard</span><span class="feat-desc">Pass rate, risks and trends on one page</span></span></div>
-      <div class="feat"><span class="feat-icon">👤</span><span class="feat-content"><span class="feat-label">Project Manager View</span><span class="feat-desc">Runs, suites and risks for one project</span></span></div>
-      <div class="feat"><span class="feat-icon">🩺</span><span class="feat-content"><span class="feat-label">Failure Analysis</span><span class="feat-desc">Failures grouped by common cause</span></span></div>
-      <div class="feat"><span class="feat-icon">⏱️</span><span class="feat-content"><span class="feat-label">Time to Fix</span><span class="feat-desc">How long a failing test stays broken</span></span></div>
-      <div class="feat"><span class="feat-icon">🎥</span><span class="feat-content"><span class="feat-label">Run Recordings</span><span class="feat-desc">Video, screenshots &amp; traces</span></span></div>
-      <div class="feat"><span class="feat-icon">🔐</span><span class="feat-content"><span class="feat-label">4-Layer Variables</span><span class="feat-desc">Locked org creds, runtime profiles</span></span></div>
-      <div class="feat"><span class="feat-icon">🔒</span><span class="feat-content"><span class="feat-label">Multi-Tenant RBAC</span><span class="feat-desc">Org isolation, role governance</span></span></div>
-      <div class="feat"><span class="feat-icon">📜</span><span class="feat-content"><span class="feat-label">Version History</span><span class="feat-desc">50-version rollback per entity</span></span></div>
-      <div class="feat"><span class="feat-icon">🤝</span><span class="feat-content"><span class="feat-label">Conflict Detection</span><span class="feat-desc">Safe multi-user editing, no overwrites</span></span></div>
-      <div class="feat"><span class="feat-icon">🔀</span><span class="feat-content"><span class="feat-label">Parallel Execution</span><span class="feat-desc">5 concurrent runs, no bottlenecks</span></span></div>
-      <div class="feat"><span class="feat-icon">💻</span><span class="feat-content"><span class="feat-label">CLI + CI/CD</span><span class="feat-desc">Trigger from any pipeline or terminal</span></span></div>
-      <div class="feat"><span class="feat-icon">🖱️</span><span class="feat-content"><span class="feat-label">Hover &amp; Tooltip</span><span class="feat-desc">Validate tooltips &amp; hover states</span></span></div>
-      <div class="feat"><span class="feat-icon">🏁</span><span class="feat-content"><span class="feat-label">Project Milestones</span><span class="feat-desc">Commit &amp; restore full project state</span></span></div>
-      <div class="feat"><span class="feat-icon">🗃️</span><span class="feat-content"><span class="feat-label">Test Data Management</span><span class="feat-desc">Datasets from CSV, Excel or JSON</span></span></div>
-      <div class="feat"><span class="feat-icon">🎲</span><span class="feat-content"><span class="feat-label">Generated Test Data</span><span class="feat-desc">Fresh emails, names, dates on every run</span></span></div>
-      <div class="feat"><span class="feat-icon">🔁</span><span class="feat-content"><span class="feat-label">Re-run with Same Data</span><span class="feat-desc">Reproduce a failure exactly</span></span></div>
-      <div class="feat"><span class="feat-icon">⛔</span><span class="feat-content"><span class="feat-label">Stop on First Fail</span><span class="feat-desc">Skip the remaining rows when one fails</span></span></div>
-      <div class="feat"><span class="feat-icon">🔎</span><span class="feat-content"><span class="feat-label">Failure Triage</span><span class="feat-desc">Every failure sorted by likely cause</span></span></div>
-      <div class="feat"><span class="feat-icon">🩹</span><span class="feat-content"><span class="feat-label">Self-Healing</span><span class="feat-desc">Proposes a new locator from the live page</span></span></div>
-      <div class="feat"><span class="feat-icon">🛠️</span><span class="feat-content"><span class="feat-label">Autofix</span><span class="feat-desc">Applies, re-runs, keeps only if it passes</span></span></div>
-      <div class="feat"><span class="feat-icon">🎲</span><span class="feat-content"><span class="feat-label">Flaky Detection &amp; Quarantine</span><span class="feat-desc">Flag unreliable tests, keep builds honest</span></span></div>
-      <div class="feat"><span class="feat-icon">🩺</span><span class="feat-content"><span class="feat-label">Environment Doctor</span><span class="feat-desc">Checks your app is up before a run</span></span></div>
-      <div class="feat"><span class="feat-icon">⏱️</span><span class="feat-content"><span class="feat-label">Time Saved</span><span class="feat-desc">Hours the agents gave back</span></span></div>
-      <div class="feat"><span class="feat-icon">📝</span><span class="feat-content"><span class="feat-label">Test Author</span><span class="feat-desc">Tests from Jira stories and API specs</span></span></div>
-      <div class="feat"><span class="feat-icon">🐞</span><span class="feat-content"><span class="feat-label">Bug Reporter</span><span class="feat-desc">Jira bugs drafted for approval</span></span></div>
-      <div class="feat"><span class="feat-icon">🚦</span><span class="feat-content"><span class="feat-label">Release Readiness</span><span class="feat-desc">A go/no-go per project</span></span></div>
-      <div class="feat"><span class="feat-icon">📥</span><span class="feat-content"><span class="feat-label">Agent Inbox</span><span class="feat-desc">Everything needing a human, in one place</span></span></div>
-      <div class="feat"><span class="feat-icon">📡</span><span class="feat-content"><span class="feat-label">Agents Live</span><span class="feat-desc">Watch the agents work</span></span></div>
-      <div class="feat"><span class="feat-icon">💬</span><span class="feat-content"><span class="feat-label">Ask Your Tests</span><span class="feat-desc">Plain-English questions about your tests</span></span></div>
-    </div>
-    </details>
-  </div>
-
-  <!-- Scroll hint -->
-  <a class="scroll-hint" href="#how-it-works">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    See it in action
-  </a>
-
 </section>
+<p class="cap" style="margin:-8px 0 72px;position:relative;z-index:2">Product screenshot with demo data.</p>
 
-<!-- ── Stats bar ── -->
-<div class="lp-stats-bar">
-  <div class="lp-container lp-stats-inner">
-    <div class="lp-stat-item"><div class="lp-stat-val">95<span>%+</span></div><div class="lp-stat-lbl">Locator Success Rate</div></div>
-    <div class="lp-stat-item"><div class="lp-stat-val">9</div><div class="lp-stat-lbl">Locator Strategies</div></div>
-    <div class="lp-stat-item"><div class="lp-stat-val">80<span>+</span></div><div class="lp-stat-lbl">Step Keywords</div></div>
-    <div class="lp-stat-item"><div class="lp-stat-val">5</div><div class="lp-stat-lbl">Concurrent Runs</div></div>
-    <div class="lp-stat-item"><div class="lp-stat-val">4</div><div class="lp-stat-lbl">Variable Layers</div></div>
-    <div class="lp-stat-item"><div class="lp-stat-val">90<span>d</span></div><div class="lp-stat-lbl">Analytics Windows</div></div>
-  </div>
-</div>
 
-<section class="lp-problem">
-  <div class="lp-container">
-    <div class="lp-problem-inner">
-      <div class="lp-fade">
-        <div class="lp-sec-label">The Problem</div>
-        <div class="lp-sec-title">Every team has these problems.<br>Most platforms ignore them.</div>
-        <div class="lp-pain-list">
-          <div class="lp-pain-item"><div class="lp-pain-icon">💔</div><div class="lp-pain-text"><strong>Brittle selectors break every sprint</strong><span>A CSS class renames. A label moves. 40 tests break. Half a sprint gone on maintenance.</span></div></div>
-          <div class="lp-pain-item"><div class="lp-pain-icon">🫥</div><div class="lp-pain-text"><strong>No cross-team visibility</strong><span>QA director checking 6 CI dashboards every morning. No unified pass/fail health view.</span></div></div>
-          <div class="lp-pain-item"><div class="lp-pain-icon">🔓</div><div class="lp-pain-text"><strong>Credentials live in test code</strong><span>API keys, tokens, prod URLs hardcoded or stored where anyone can see and override them.</span></div></div>
-          <div class="lp-pain-item"><div class="lp-pain-icon">🏚️</div><div class="lp-pain-text"><strong>10 teams, 10 automation silos</strong><span>No org-level governance. No shared components. No consistent standards across projects.</span></div></div>
-        </div>
+<section class="vsec alt" id="watch"><div class="wrap"><div class="hd"><div class="kicker">See it in action</div><h2 class="sec-h">A real run, start to finish</h2><p class="sec-p">Pick a suite, start the run on a real browser and read the result, all in under a minute.</p></div><div class="vgrid n1"><figure class="vcard big"><button class="vid" type="button" data-yt="yBbBKvvfwhQ" data-title="Testovex: Run a Test and Read the Results" aria-label="Play video: Run a Test and Read the Results"><img src="/assets/video/run-a-test.jpg" alt="" width="1280" height="720" loading="lazy" /><span class="play" aria-hidden="true"></span><span class="dur">0:58</span></button><figcaption><b>Run a Test and Read the Results</b><span>Pick a suite, choose a variable profile, start the run and watch it step by step.</span><a href="https://youtu.be/yBbBKvvfwhQ" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure></div><p class="cap">Product videos use demo data.</p></div></section>
+<section id="platform">
+  <div class="wrap">
+    <div class="center">
+      <div class="kicker">The platform</div>
+      <h2 class="sec-h">One platform from first test to release decision</h2>
+      <p class="sec-p">Everything a QA organisation needs, in one governed place instead of ten separate frameworks.</p>
+    </div>
+    <div class="cards3">
+      <div class="card">
+        <span class="n">1</span>
+        <h3>Build without scripts</h3>
+        <p>Create tests the way your team already works.</p>
+        <ul>
+          <li>Chrome recorder with smart locators</li>
+          <li>Visual builder with loops, conditions and reusable components</li>
+          <li>Generate from a URL, or draft from a user story with Blueprint</li>
+        </ul>
+        <a class="more" href="/coverage">See coverage &rarr;</a>
       </div>
-      <div class="lp-fade">
-        <div class="lp-sec-label">The Solution</div>
-        <div class="lp-sec-title">One ACOE platform built to solve all four.</div>
-        <div class="lp-solution-list">
-          <div class="lp-solution-item"><div class="lp-solution-icon">🎯</div><div class="lp-solution-text"><strong>Smart Locator Engine — 9 strategies, 95%+ success</strong><span>Captures 9 locator strategies per element during recording. Falls back automatically when the primary fails.</span></div></div>
-          <div class="lp-solution-item"><div class="lp-solution-icon">📊</div><div class="lp-solution-text"><strong>Platform-level analytics across all projects</strong><span>7, 14, 30, 90-day dashboards. Pass rates, failure trends, run volume — one view for the whole org.</span></div></div>
-          <div class="lp-solution-item"><div class="lp-solution-icon">🔒</div><div class="lp-solution-text"><strong>Locked credentials at the org level</strong><span>Org variables are locked — test authors use them in runs but can never read or override them.</span></div></div>
-          <div class="lp-solution-item"><div class="lp-solution-icon">🏢</div><div class="lp-solution-text"><strong>Multi-org, multi-project governance</strong><span>Separate orgs, shared platform. Roles, permissions, and reusable components across every project.</span></div></div>
-        </div>
+      <div class="card">
+        <span class="n">2</span>
+        <h3>Run anywhere</h3>
+        <p>Testovex runs on Playwright, so runs are fast and real.</p>
+        <ul>
+          <li>Chrome, Firefox and Safari in the Testovex cloud</li>
+          <li>Private Runners reach apps inside your network over outbound HTTPS only</li>
+          <li>CLI and API for any CI/CD pipeline</li>
+        </ul>
+        <a class="more" href="/platform">See the platform &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="n">3</span>
+        <h3>Know why, then fix it</h3>
+        <p>Every run is explained, not just pass or fail.</p>
+        <ul>
+          <li>Video, screenshots and traces on every run</li>
+          <li>Failures sorted by likely cause</li>
+          <li>Fixes proposed from the live page</li>
+        </ul>
+        <a class="more" href="/agents">Meet the agents &rarr;</a>
       </div>
     </div>
   </div>
 </section>
 
-
-<section class="ex-section" id="explore">
-  <div class="lp-container">
-    <div class="ex-head lp-fade">
-      <div class="lp-sec-label">Explore Testovex</div>
-      <div class="lp-sec-title">Everything in the platform, one page at a time.</div>
-      <p class="lp-sec-sub">Pick the area you care about. Each page goes deep on one part of the product.</p>
-    </div>
-    <div class="ex-grid">
-      <a class="ex-card lp-fade" href="/platform"><div class="ex-ico">🎬</div><h3>Platform</h3><p>Browser recorder, smart locator engine, run diagnostics, version history and the CLI.</p><span class="ex-link">See the platform →</span></a>
-      <a class="ex-card lp-fade" href="/agents"><div class="ex-ico">🤖</div><h3>Agents</h3><p>Test Author, Autofix, Self-Healing, Failure Triage, Bug Reporter, Release Readiness and more, working across the whole testing loop.</p><span class="ex-link">Meet the agents →</span></a>
-      <a class="ex-card lp-fade" href="/coverage"><div class="ex-ico">🧪</div><h3>Coverage</h3><p>Generate tests from a URL, a user story or an API file, and run them against many data sets.</p><span class="ex-link">Create coverage →</span></a>
-      <a class="ex-card lp-fade" href="/leaders"><div class="ex-ico">🧭</div><h3>For Leaders</h3><p>Org dashboards, release readiness, the shared component library, and enterprise security.</p><span class="ex-link">For QA leaders →</span></a>
-      <a class="ex-card lp-fade" href="/pricing"><div class="ex-ico">💳</div><h3>Pricing &amp; ROI</h3><p>Simple per-organization plans, free during beta, and a calculator for what your team's time is worth.</p><span class="ex-link">See pricing →</span></a>
-      <a class="ex-card lp-fade" href="/roadmap"><div class="ex-ico">🗺️</div><h3>Roadmap &amp; FAQ</h3><p>What ships after beta, plus answers to the questions QA and security teams ask first.</p><span class="ex-link">Read more →</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="hiw-section" id="how-it-works">
-  <div class="section-eyebrow">How it works</div>
-  <h2 class="section-title">From recording to passing test in minutes</h2>
-  <p class="section-sub">No Playwright knowledge required. No scripting. No infrastructure setup.</p>
-
-  <div class="hiw-steps">
-
-    <div class="hiw-step">
-      <div class="hiw-num">1</div>
-      <div class="hiw-step-tag">Chrome Extension</div>
-      <div class="hiw-step-title">Record in your browser</div>
-      <div class="hiw-step-desc">Install the Testovex recorder extension. Click through your app normally — every click, input, navigation, hover, and assertion is captured automatically. Works inside Shadow DOM components and iframes too.</div>
-    </div>
-
-    <div class="hiw-step">
-      <div class="hiw-num">2</div>
-      <div class="hiw-step-tag">No-Code Builder</div>
-      <div class="hiw-step-title">Build &amp; organise your suite</div>
-      <div class="hiw-step-desc">Recorded steps become a structured test case in the builder. Add control flow — loops, if/else, waits. Package steps into reusable components. Group tests into suites with one click.</div>
-    </div>
-
-    <div class="hiw-step">
-      <div class="hiw-num">3</div>
-      <div class="hiw-step-tag">Playwright Engine</div>
-      <div class="hiw-step-title">Run &amp; diagnose instantly</div>
-      <div class="hiw-step-desc">Trigger from the UI, CLI, or CI pipeline. Every run captures a full video, step-level screenshots, and Playwright traces. When something fails, you know exactly where and why — before stakeholders ask.</div>
-    </div>
-
-  </div>
-
-  <div class="hiw-callout">
-    <div class="hiw-callout-icon">⚡</div>
-    <div class="hiw-callout-text">
-      <div class="hiw-callout-title">9 locator strategies — 95%+ test reliability</div>
-      <div class="hiw-callout-desc">Testovex's smart locator engine tries ARIA roles, test IDs, CSS, XPath, label text, shadow DOM, and iframe selectors in priority order — so your tests survive UI changes that would break hand-written Playwright scripts.</div>
-    </div>
-  </div>
-
-
-</section>
-
-<section class="demo-section" id="demo">
-  <style>
-    .demo-section { position: relative; z-index: 10; padding: 64px 48px 72px; border-top: 1px solid rgba(255,255,255,0.07); text-align: center; }
-    .demo-inner { max-width: 880px; margin: 0 auto; }
-    .demo-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #818CF8; margin-bottom: 10px; }
-    .demo-title { font-size: clamp(24px, 2.5vw, 34px); font-weight: 800; letter-spacing: -0.8px; color: #fff; }
-    .demo-title span { color: #818CF8; }
-    .demo-sub { font-size: 15px; color: rgba(255,255,255,0.5); margin: 12px auto 32px; max-width: 560px; line-height: 1.6; }
-    .demo-player { display: block; width: 100%; border: none; padding: 0; background: none; cursor: pointer; border-radius: 16px; }
-    .demo-poster { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid rgba(99,102,241,0.3); background: radial-gradient(ellipse 80% 80% at 50% 0%, rgba(79,70,229,0.35), rgba(15,23,42,0.9)), #0A1628; display: flex; align-items: center; justify-content: center; transition: border-color .2s, transform .2s; }
-    .demo-player:hover .demo-poster { border-color: rgba(99,102,241,0.6); transform: translateY(-3px); }
-    .demo-play { width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg,#4F46E5,#4338CA); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 30px rgba(67,56,202,0.6); transition: transform .2s; }
-    .demo-player:hover .demo-play { transform: scale(1.08); }
-    .demo-duration { position: absolute; bottom: 14px; right: 14px; font-size: 12px; font-weight: 700; color: #fff; background: rgba(0,0,0,0.55); padding: 3px 10px; border-radius: 6px; }
-    .demo-poster-label { position: absolute; top: 16px; left: 16px; font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); padding: 4px 12px; border-radius: 999px; }
-    /* Modal */
-    .demo-modal { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(5,8,18,0.88); backdrop-filter: blur(6px); align-items: center; justify-content: center; padding: 24px; }
-    .demo-modal.open { display: flex; }
-    .demo-modal-inner { position: relative; width: 100%; max-width: 960px; }
-    .demo-frame { width: 100%; aspect-ratio: 16 / 9; background: #0A1628; border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-    .demo-frame iframe, .demo-frame video { width: 100%; height: 100%; border: 0; }
-    .demo-soon { font-size: 14px; color: rgba(255,255,255,0.5); padding: 24px; text-align: center; line-height: 1.6; }
-    .demo-soon code { color: #A5B4FC; background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 4px; font-size: 12px; }
-    .demo-close { position: absolute; top: -44px; right: 0; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
-    .demo-close:hover { background: rgba(255,255,255,0.16); }
-    @media (max-width: 860px) { .demo-section { padding: 48px 24px; } }
-  </style>
-  <div class="demo-inner">
-    <div class="demo-eyebrow">See it in action</div>
-    <h2 class="demo-title">Record once. Run <span>forever</span>. Zero code.</h2>
-    <p class="demo-sub">A real checkout flow — 12 steps recorded in minutes, executed in 34 seconds. 100% pass, first try.</p>
-    <div style="position: relative; width: 100%; max-width: 860px; margin: 8px auto 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(99,102,241,0.25); box-shadow: 0 24px 80px rgba(67,56,202,0.25);">
-      <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-        <iframe
-                src="https://www.youtube.com/embed/tfurfvA5QLc?rel=0&modestbranding=1&color=white"
-                title="Testovex Demo — Record & Run a 12-Step Checkout Test in Under 2 Minutes"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-        </iframe>
+<section class="alt">
+  <div class="wrap">
+    <div class="row">
+      <div class="txt">
+        <div class="kicker">Coverage</div>
+        <h3>Every kind of check in one test case</h3>
+        <p>UI, API, accessibility, performance and visual checks run in a single test and land in a single report.</p>
+        <ul>
+          <li><b>Mix browser steps and API calls</b> in the same flow, with values passed between them.</li>
+          <li><b>Quality checks are built in:</b> axe-core accessibility checks, performance budgets and visual baselines.</li>
+          <li><b>Run one flow against many data rows</b> from CSV, Excel, JSON or generated data.</li>
+        </ul>
+        <a class="more" href="/coverage">Explore coverage &rarr;</a>
+      </div>
+      <div>
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><b>test case builder</b></div>
+          <img src="/assets/home/editor.webp" width="1800" height="1012" loading="lazy" alt="Testovex test case builder with an API step and JSON path assertions" /></div>
+        <p class="cap">Product screenshot with demo data.</p>
       </div>
     </div>
-    <p style="margin-top: 16px; font-size: 12px; color: rgba(255,255,255,0.22);">No voiceover. No editing tricks. This is Testovex running live.</p>
 
-    <!-- Second demo: AI test generation from a URL -->
-    <div style="margin-top: 64px; padding-top: 56px; border-top: 1px solid rgba(255,255,255,0.07);">
-      <div class="demo-eyebrow">New · AI test generation</div>
-      <h2 class="demo-title">Paste a URL. Get a <span>full test suite</span>.</h2>
-      <p class="demo-sub">One login URL in — 14 executable test cases out: happy path, negative, UX &amp; validation. All 14 ran in under 90 seconds.</p>
-      <div style="position: relative; width: 100%; max-width: 860px; margin: 8px auto 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(99,102,241,0.25); box-shadow: 0 24px 80px rgba(67,56,202,0.25);">
-        <div style="position: relative; padding-bottom: 56.25%; height: 0;">
-          <iframe
-                  src="https://www.youtube.com/embed/rHaTDobOW1A?rel=0&modestbranding=1&color=white"
-                  title="Testovex AI Demo — Paste a URL, Get 14 Runnable Tests in Under a Minute"
-                  frameborder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowfullscreen
-                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-          </iframe>
-        </div>
+    <div class="row flip">
+      <div>
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><b>agent inbox</b></div>
+          <img src="/assets/home/agent-inbox.webp" width="1800" height="812" loading="lazy" alt="Agent Inbox listing a proposed locator fix, a flaky test and a drafted Jira bug for review" /></div>
+        <p class="cap">Product screenshot with demo data.</p>
       </div>
-      <p style="margin-top: 16px; font-size: 12px; color: rgba(255,255,255,0.22);">AI drafts every test. Your QA reviews, refines &amp; approves — you stay in control.</p>
+      <div class="txt">
+        <div class="kicker">Agents</div>
+        <h3>Agents do the legwork. People stay in control.</h3>
+        <p>Twelve agents cover the testing loop: they triage failures, propose fixes, draft bugs and tests. Which ones you get depends on your plan. Everything that needs a decision lands in one inbox.</p>
+        <ul>
+          <li><b>Drafted tests and bugs count only after a person approves them.</b> Any agent can be switched off.</li>
+          <li><b>Failure Triage and Flaky detection</b> tell you why a test failed and which ones cannot be trusted.</li>
+          <li><b>Self-Healing, Bug Reporter and Release Readiness</b> propose a new locator, draft the Jira bug and give a go/no-go.</li>
+        </ul>
+        <a class="more" href="/agents">See all 12 agents &rarr;</a>
+      </div>
     </div>
 
-    <!-- Third: Blueprint Shift-Left -->
-    <div style="margin-top: 64px; padding-top: 56px; border-top: 1px solid rgba(255,255,255,0.07);">
-      <div class="demo-eyebrow">New · Blueprint Shift-Left</div>
-      <h2 class="demo-title">Test the requirement. <span>Before the app exists.</span></h2>
-      <p class="demo-sub">Most testing starts after a feature ships. Blueprint starts at the user story — and tells you the moment the build doesn't match what was actually specified.</p>
-      <div class="bp-steps" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px;margin:32px auto 0;text-align:left;">
-        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:20px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(99,102,241,0.18);color:#A5B4FC;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;margin-bottom:12px;">1</div>
-          <h4 style="font-size:14px;font-weight:700;color:rgba(255,255,255,0.88);margin-bottom:6px;">Paste the requirement</h4>
-          <p style="font-size:12.5px;color:rgba(255,255,255,0.44);line-height:1.6;">A user story or acceptance criteria — whatever you've already written. No app needed yet.</p>
-        </div>
-        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:20px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(99,102,241,0.18);color:#A5B4FC;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;margin-bottom:12px;">2</div>
-          <h4 style="font-size:14px;font-weight:700;color:rgba(255,255,255,0.88);margin-bottom:6px;">Get full test cases in minutes</h4>
-          <p style="font-size:12.5px;color:rgba(255,255,255,0.44);line-height:1.6;">Happy path, negative, validation, navigation — generated from the spec, ready to review.</p>
-        </div>
-        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:20px;">
-          <div style="width:32px;height:32px;border-radius:8px;background:rgba(99,102,241,0.18);color:#A5B4FC;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;margin-bottom:12px;">3</div>
-          <h4 style="font-size:14px;font-weight:700;color:rgba(255,255,255,0.88);margin-bottom:6px;">One click, fully executable</h4>
-          <p style="font-size:12.5px;color:rgba(255,255,255,0.44);line-height:1.6;">When the feature ships, "Bind to app" turns every test into real, runnable automation — and flags anything the build is missing.</p>
-        </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kicker">For leaders</div>
+        <h3>Answers for leaders, without the spreadsheet</h3>
+        <p>One view of quality across every project, so nobody checks six CI dashboards every morning.</p>
+        <ul>
+          <li><b>Executive scorecard:</b> pass rate, risks and trends for the whole organisation.</li>
+          <li><b>Release readiness by project,</b> with failure and test-health breakdowns.</li>
+          <li><b>Automation value</b> shown as an estimate of hours avoided.</li>
+        </ul>
+        <a class="more" href="/leaders">For QA leaders &rarr;</a>
       </div>
-      <p style="margin-top: 20px; font-size: 12px; color: rgba(255,255,255,0.22);">Tests exist before the code does. Gaps surface before release — not after a customer finds them.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cta-section" id="beta">
-  <div class="section-eyebrow" style="margin-bottom:12px;">Limited beta access</div>
-  <h2 class="cta-title">Ready to transform your QA team?</h2>
-  <p class="cta-sub">Join the waitlist and be among the first to experience enterprise test automation done right.</p>
-
-  <form class="cta-form" id="ctaForm">
-    <input type="email" id="ctaEmailInput" placeholder="Enter your work email" required autocomplete="email" />
-    <button type="submit">Get Early Access →</button>
-  </form>
-  <p class="cta-note">Free during beta · No credit card required · Unsubscribe anytime</p>
-
-  <div class="cta-success" id="ctaSuccess" style="margin-top: 12px;">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
-    You're on the list! We'll review and send your invite soon.
-  </div>
-</section>
-
-<section class="whn-section">
-  <style>
-    .whn-section { position: relative; z-index: 10; padding: 56px 48px 64px; border-top: 1px solid rgba(255,255,255,0.07); }
-    .whn-inner { max-width: 1000px; margin: 0 auto; }
-    .whn-eyebrow { text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #818CF8; margin-bottom: 28px; }
-    .whn-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    @media (max-width: 720px) { .whn-steps { grid-template-columns: 1fr; } }
-    .whn-step { display: flex; gap: 14px; align-items: flex-start; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 18px 20px; }
-    .whn-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg,#4F46E5,#4338CA); color: #fff; font-size: 15px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
-    .whn-step h4 { font-size: 14px; font-weight: 700; color: #fff; margin: 3px 0 5px; }
-    .whn-step p { font-size: 12.5px; color: rgba(255,255,255,0.5); line-height: 1.55; margin: 0; }
-    @media (max-width: 860px) { .whn-section { padding: 40px 24px; } }
-  </style>
-  <div class="whn-inner">
-    <div class="whn-eyebrow">What happens after you join</div>
-    <div class="whn-steps">
-      <div class="whn-step">
-        <span class="whn-num">1</span>
-        <div><h4>You're on the list</h4><p>Instant confirmation. Invites go out in order — first come, first served.</p></div>
-      </div>
-      <div class="whn-step">
-        <span class="whn-num">2</span>
-        <div><h4>Free founder onboarding</h4><p>A short guided session to set up your org and record your first test together.</p></div>
-      </div>
-      <div class="whn-step">
-        <span class="whn-num">3</span>
-        <div><h4>First suite running</h4><p>Most teams have a real regression suite live on day one — free during beta.</p></div>
+      <div>
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><b>analytics and reports</b></div>
+          <img src="/assets/home/reports.webp" width="1800" height="1012" loading="lazy" alt="Testovex analytics page with pass rate, run trend and recent runs" /></div>
+        <p class="cap">Product screenshot with demo data.</p>
       </div>
     </div>
   </div>
 </section>
 
+<section id="security">
+  <div class="wrap">
+    <div class="center">
+      <div class="kicker">Security and governance</div>
+      <h2 class="sec-h">Built for organisations that answer to security teams</h2>
+    </div>
+    <div class="sec-grid">
+      <div><b>Tenant isolation</b><span>Every organisation is fully isolated, with role-based access control.</span></div>
+      <div><b>Locked credentials</b><span>Org-level variables can be used in runs but never read or overridden by test authors.</span></div>
+      <div><b>Private Runners</b><span>Test internal apps with outbound HTTPS only. No inbound ports, no VPN.</span></div>
+      <div><b>Audit history</b><span>An exportable audit log, with history from 7 days up to a year or more by plan.</span></div>
+    </div>
+  </div>
+</section>
 
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="kicker">Explore</div>
+      <h2 class="sec-h">Go deeper, one topic at a time</h2>
+    </div>
+    <div class="ex">
+      <a href="/platform"><b>Platform</b><span>Recorder, smart locators, run diagnostics, version history and CLI.</span><em>See the platform &rarr;</em></a>
+      <a href="/agents"><b>Agents</b><span>What each of the 12 agents does and how you stay in control.</span><em>Meet the agents &rarr;</em></a>
+      <a href="/coverage"><b>Coverage</b><span>UI, API, data-driven and quality checks, from a URL or a user story.</span><em>Create coverage &rarr;</em></a>
+      <a href="/leaders"><b>For Leaders</b><span>Org dashboards, shared component library and governance.</span><em>For QA leaders &rarr;</em></a>
+      <a href="/pricing"><b>Pricing and ROI</b><span>Simple plans per organisation, free during beta, plus a calculator.</span><em>See pricing &rarr;</em></a>
+      <a href="/roadmap"><b>Roadmap and FAQ</b><span>What ships after beta and the questions security teams ask first.</span><em>Read more &rarr;</em></a>
+    </div>
+  </div>
+</section>
+
+<a id="beta" aria-hidden="true"></a><section class="cta" id="join">
+  <div class="wrap">
+    <div class="kicker">Limited beta access</div>
+    <h2 class="sec-h">Bring your QA organisation onto one platform</h2>
+    <p class="sec-p" style="margin-left:auto;margin-right:auto">Join the waitlist. Beta is free, and early members get direct access to the founder.</p>
+    <form class="wl" id="joinForm2" novalidate>
+      <label class="sr" for="email2">Work email</label>
+      <input id="email2" type="email" placeholder="Work email" autocomplete="email" required />
+      <button class="btn btn-primary" type="submit">Get early access</button>
+    </form>
+    <p class="ok" id="joinOk2" role="status"></p>
+    <p class="hint">By joining you agree to our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-of-use">Terms of Use</a>. Unsubscribe any time.</p>
+  </div>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="sf-inner">
-    <div class="sf-brand">
-      <a class="sf-logo" href="/">Testo<span>vex</span></a>
-      <p>No-code, Playwright-backed test automation for ACOE teams. Record, run and fix tests, with agents that explain every failure.</p>
-      <div class="socials">
-        <a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a>
+<footer class="nx-foot">
+  <div class="nx-fin">
+    <div class="nx-fgrid">
+      <div>
+        <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
+        <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
       </div>
+      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
     </div>
-    <div class="sf-col">
-      <h5>Product</h5>
-      <a href="/platform">Platform</a>
-      <a href="/agents">Agents</a>
-      <a href="/coverage">Coverage</a>
-      <a href="/leaders">For Leaders</a>
-    </div>
-    <div class="sf-col">
-      <h5>Company</h5>
-      <a href="/pricing">Pricing</a>
-      <a href="/roadmap">Roadmap &amp; FAQ</a>
-      <a href="mailto:hello@testovex.com">Contact us</a>
-      <a href="#beta">Join the beta</a>
-    </div>
-    <div class="sf-col">
-      <h5>Resources</h5>
-      <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-      <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-      <a href="/privacy-policy">Privacy Policy</a>
-      <a href="/terms-of-use">Terms of Use</a>
-    </div>
+    <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
   </div>
-  <div class="sf-bottom">© 2026 Puneet Kamboj · Testovex. All rights reserved. · <a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
 </footer>
 
-<script src="assets/site.js?v=9c671626" defer></script>
-<script src="/assets/chatbot.js?v=6" defer></script>
+<script>
+(function () {
+  // Waitlist: same API the current site uses (email only).
+  function wire(formId, okId) {
+    var f = document.getElementById(formId), ok = document.getElementById(okId);
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var inp = f.querySelector('input'), v = inp.value.trim().toLowerCase();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { ok.style.display = 'block'; ok.style.color = '#F87171'; ok.textContent = 'Please enter a valid email address.'; return; }
+      var b = f.querySelector('button'); b.disabled = true;
+      fetch('https://app.testovex.com/api/waitlist', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: v }) })
+        .then(function (r) { if (r.status === 409) return 'This email is already on the waitlist.'; if (!r.ok) throw 0; return "You're on the list! We'll review it and send your invite soon."; })
+        .then(function (m) { f.style.display = 'none'; ok.style.display = 'block'; ok.style.color = ''; ok.textContent = m; })
+        .catch(function () { b.disabled = false; ok.style.display = 'block'; ok.style.color = '#F87171'; ok.textContent = 'That did not go through. Please try again, or email hello@testovex.com.'; });
+    });
+  }
+  wire('joinForm', 'joinOk'); wire('joinForm2', 'joinOk2');
+})();
+</script>
+
+<script src="/assets/shell.js?v=3" defer></script>
+<script src="/assets/chatbot.js?v=8" defer></script>
 </body>
 </html>

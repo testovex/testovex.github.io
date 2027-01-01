@@ -1,291 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('tvx_theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}d.setAttribute('data-theme',t);d.setAttribute('data-theme-switch','')})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pricing — Testovex</title>
   <meta name="description" content="Simple per-organization pricing, free during beta. Plans for small teams to enterprises, plus an ROI calculator." />
-
-  <!-- Open Graph / LinkedIn / Facebook -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://testovex.com/pricing" />
-  <meta property="og:title"       content="Pricing — Testovex" />
-  <meta property="og:description" content="Simple per-organization pricing, free during beta. Plans for small teams to enterprises, plus an ROI calculator." />
-  <meta property="og:image"       content="https://testovex.com/og-image.png" />
-  <meta property="og:image:width"  content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:site_name"   content="Testovex" />
-
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:site"        content="@testovex" />
-  <meta name="twitter:title"       content="Pricing — Testovex" />
-  <meta name="twitter:description" content="Simple per-organization pricing, free during beta. Plans for small teams to enterprises, plus an ROI calculator." />
-  <meta name="twitter:image"       content="https://testovex.com/og-image.png" />
-
   <link rel="canonical" href="https://testovex.com/pricing" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Testovex" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://testovex.com/pricing" />
+  <meta property="og:title" content="Pricing — Testovex" />
+  <meta property="og:description" content="Simple per-organization pricing, free during beta. Plans for small teams to enterprises, plus an ROI calculator." />
+  <meta property="og:image" content="https://testovex.com/assets/og/pricing.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Testovex pricing: plans that fit how you release" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@testovex" />
+  <meta name="twitter:title" content="Pricing — Testovex" />
+  <meta name="twitter:description" content="Simple per-organization pricing, free during beta. Plans for small teams to enterprises, plus an ROI calculator." />
+  <meta name="twitter:image" content="https://testovex.com/assets/og/pricing.png" />
+  <meta name="twitter:image:alt" content="Testovex pricing: plans that fit how you release" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://testovex.com/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://testovex.com/pricing"}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=61c548e0" />
-  <style>
-    .pn { position: relative; z-index: 10; }
-    .pn-inner { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
-    .pn-section { padding: 56px 0 24px; }
-    .pn-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #818CF8; text-align: center; margin-bottom: 8px; }
-    .pn-h2 { font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; letter-spacing: -0.6px; text-align: center; margin-bottom: 10px; }
-    .pn-sub { color: rgba(255,255,255,0.55); text-align: center; max-width: 620px; margin: 0 auto 28px; font-size: 15px; line-height: 1.6; }
-    .pn-founding { max-width: 720px; margin: 0 auto 8px; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; text-align: center; background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.25); border-radius: 12px; padding: 12px 16px; }
-    .pn-pill { font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #0F172A; background: #6EE7B7; padding: 3px 10px; border-radius: 999px; }
-    .pn-ftxt { font-size: 14px; color: #D1FAE5; } .pn-ftxt b { color: #fff; }
-
-    .pr-seg { display: inline-flex; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 4px; gap: 4px; flex-wrap: wrap; justify-content: center; }
-    .pr-seg-btn { font-family: inherit; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.55); background: transparent; border: none; cursor: pointer; padding: 8px 16px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; transition: background .15s, color .15s; }
-    .pr-seg-btn:hover { color: rgba(255,255,255,0.85); }
-    .pr-seg-btn.active { background: #4F46E5; color: #fff; }
-    .pr-seg-save { font-size: 10.5px; font-weight: 700; color: #6EE7B7; }
-    .pr-seg-btn.active .pr-seg-save { color: #C7FBE4; }
-    .pn-toggle { display: flex; justify-content: center; margin: 26px 0 36px; }
-
-    /* plan cards */
-    .pn-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
-    @media (max-width: 1000px) { .pn-cards { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .pn-cards { grid-template-columns: 1fr; } }
-    .pn-card { background: rgba(30,41,59,0.55); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; padding: 26px 22px; display: flex; flex-direction: column; position: relative; }
-    .pn-card.hot { border: 2px solid #6366F1; background: rgba(49,46,129,0.35); }
-    .pn-badge { position: absolute; top: -12px; left: 22px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #fff; background: #4F46E5; padding: 4px 12px; border-radius: 999px; }
-    .pn-name { font-size: 19px; font-weight: 700; }
-    .pn-who { font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 4px; min-height: 36px; line-height: 1.4; }
-    .pn-price { display: flex; align-items: baseline; gap: 6px; margin: 14px 0 2px; }
-    .pn-price .pr-amt { font-size: 36px; font-weight: 800; letter-spacing: -1px; }
-    .pn-price .pr-per { font-size: 13px; color: rgba(255,255,255,0.45); }
-    .pn-billed { font-size: 12px; color: rgba(129,140,248,0.85); min-height: 18px; margin-bottom: 16px; }
-    .pn-btn { display: block; text-align: center; font-size: 14px; font-weight: 600; padding: 11px; border-radius: 10px; text-decoration: none; margin-bottom: 18px; }
-    .pn-btn.pb-p { background: #4F46E5; color: #fff; } .pn-btn.pb-p:hover { background: #4338CA; }
-    .pn-btn.pb-g { color: #C7D2FE; border: 1px solid rgba(255,255,255,0.18); } .pn-btn.pb-g:hover { background: rgba(255,255,255,0.05); }
-    .pn-key { display: grid; gap: 10px; padding: 14px 0; border-top: 1px solid rgba(255,255,255,0.08); }
-    .pn-kv { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; }
-    .pn-kv span { color: rgba(255,255,255,0.55); } .pn-kv b { color: #fff; font-weight: 600; text-align: right; }
-    .pn-agents { margin-top: 6px; padding: 12px; border-radius: 12px; background: rgba(99,102,241,0.12); border: 1px solid rgba(99,102,241,0.25); font-size: 12.5px; color: rgba(255,255,255,0.75); line-height: 1.45; }
-    .pn-agents b { display: block; color: #fff; font-size: 14px; margin-bottom: 3px; }
-    .pn-ups { list-style: none; margin-top: 14px; display: grid; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.75); }
-    .pn-ups li::before { content: "✓"; color: #6EE7B7; font-weight: 700; margin-right: 8px; }
-    .pn-ups li.h { color: rgba(255,255,255,0.4); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
-    .pn-ups li.h::before { content: ""; margin: 0; }
-
-    /* which plan */
-    .pn-pick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-    @media (max-width: 1000px) { .pn-pick { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .pn-pick { grid-template-columns: 1fr; } }
-    .pn-pk { border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 16px; background: rgba(15,23,42,0.4); font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,0.7); }
-    .pn-pk b { display: block; color: #fff; margin-bottom: 4px; font-size: 14px; }
-    .pn-pk em { font-style: normal; color: #A5B4FC; font-weight: 600; }
-
-    /* comparison table */
-    .cm-wrap { border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; overflow-x: auto; background: rgba(15,23,42,0.5); }
-    table.cm { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 760px; font-size: 14px; }
-    .cm thead th { position: sticky; top: 0; z-index: 5; background: #111A33; padding: 18px 12px 14px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.12); font-weight: 700; font-size: 15px; vertical-align: bottom; }
-    .cm thead th:first-child { text-align: left; width: 34%; color: rgba(255,255,255,0.5); font-weight: 600; font-size: 13px; }
-    .cm thead th small { display: block; font-size: 12px; color: #A5B4FC; font-weight: 600; margin-top: 3px; }
-    .cm thead th.hot { background: #1E1B4B; color: #fff; box-shadow: inset 0 3px 0 #6366F1; }
-    .cm tbody th[scope=row] { text-align: left; padding: 12px 14px; font-weight: 500; color: rgba(255,255,255,0.85); border-bottom: 1px solid rgba(255,255,255,0.05); }
-    .cm td { text-align: center; padding: 12px 8px; border-bottom: 1px solid rgba(255,255,255,0.05); color: rgba(255,255,255,0.85); }
-    .cm td:nth-child(3) { background: rgba(79,70,229,0.07); }
-    .cm-t { font-weight: 600; font-size: 13.5px; }
-    .cm-y { color: #6EE7B7; font-weight: 800; font-size: 16px; } .cm-n { color: rgba(255,255,255,0.22); }
-    .cm-note { display: block; font-size: 12px; color: rgba(255,255,255,0.4); font-weight: 400; margin-top: 3px; line-height: 1.4; }
-    .cm-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; margin-left: 8px; vertical-align: middle; }
-    .cm-tag.r { background: rgba(148,163,184,0.18); color: #CBD5E1; } .cm-tag.a { background: rgba(245,158,11,0.18); color: #FCD34D; }
-    .cm-group th { background: rgba(99,102,241,0.14); text-align: left; padding: 12px 14px; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #C7D2FE; border-bottom: 1px solid rgba(255,255,255,0.08); }
-    .cm-gsub { text-transform: none; letter-spacing: 0; font-weight: 500; color: rgba(255,255,255,0.45); margin-left: 12px; font-size: 12.5px; }
-    .cm tbody th[scope=row] { position: sticky; left: 0; background: #0F172A; z-index: 2; }
-    .cm-foot td { padding: 18px 8px; border-bottom: none; }
-    .pn-legend { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; font-size: 12.5px; color: rgba(255,255,255,0.5); margin-top: 14px; }
-    .pn-addons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    @media (max-width: 760px) { .pn-addons { grid-template-columns: 1fr; } }
-    .pn-ad { border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 22px; background: rgba(30,41,59,0.45); }
-    .pn-ad h3 { font-size: 17px; margin-bottom: 6px; } .pn-ad p { color: rgba(255,255,255,0.6); font-size: 14px; line-height: 1.55; }
-    .pn-ad ul { list-style: none; margin-top: 12px; display: grid; gap: 6px; font-size: 13.5px; color: rgba(255,255,255,0.75); }
-    .pn-ad li::before { content: "✓"; color: #6EE7B7; font-weight: 700; margin-right: 8px; }
-    .pn-ad .pv { margin-top: 14px; font-size: 13px; color: #A5B4FC; font-weight: 600; }
-    .pn-cta { text-align: center; margin: 44px 0 70px; padding: 34px 20px; border-radius: 18px; background: linear-gradient(180deg, rgba(49,46,129,0.35), rgba(15,23,42,0.2)); border: 1px solid rgba(99,102,241,0.3); }
-    .pn-cta h3 { font-size: 24px; margin-bottom: 8px; } .pn-cta p { color: rgba(255,255,255,0.6); margin-bottom: 20px; }
-    @media (max-width: 860px) { .pn-inner { padding: 0 16px; } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/shell.css?v=4" />
+  <link rel="stylesheet" href="/assets/home.css?v=22" />
+  <link rel="stylesheet" href="/assets/pages.css?v=7" />
   <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
   <script src="/assets/consent.js?v=2" defer></script>
+  <link rel="stylesheet" href="/assets/pricing.css?v=1" />
 </head>
-<body>
-
-<!-- Background -->
-<div class="bg"></div>
-
-<nav>
-  <a class="nav-logo" href="/">
-    <div class="nav-logo-icon">
-      <svg width="28" height="28" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0F172A"/>
-            <stop offset="100%" stop-color="#1A3FAA"/>
-          </linearGradient>
-        </defs>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#sg)"/>
-        <polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/>
-        <rect x="125" y="87" width="150" height="50" fill="white"/>
-        <rect x="175" y="137" width="50" height="105" fill="white"/>
-        <circle cx="200" cy="284" r="16" fill="#10B981"/>
-        <polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+<body class="pg">
+<header class="nx-head" id="nxHead">
+  <div class="nx-in">
+    <a class="nx-brand" href="/" aria-label="Testovex home"><svg width="30" height="30" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="nxsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1A3FAA"/></linearGradient></defs><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="url(#nxsg)"/><polygon points="54,24 346,24 376,54 376,218 200,376 24,218 24,54" fill="none" stroke="#6384D4" stroke-width="4" stroke-opacity="0.6"/><rect x="125" y="87" width="150" height="50" fill="white"/><rect x="175" y="137" width="50" height="105" fill="white"/><circle cx="200" cy="284" r="16" fill="#10B981"/><polyline points="192,284 198,291 210,275" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Testo<i>vex</i></b></a>
+    <ul class="nx-links" id="nxLinks">
+      <li><a href="/platform">Platform</a></li>
+      <li><a href="/coverage">Coverage</a></li>
+      <li><a href="/agents">Agents</a></li>
+      <li><a href="/leaders">For Leaders</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/roadmap">Roadmap &amp; FAQ</a></li>
+      <li class="mob"><a href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a></li>
+      <li class="mob"><a href="https://app.testovex.com/login">Log in</a></li>
+    </ul>
+    <div class="nx-acts">
+      <button class="nx-theme" id="nxTheme" type="button" aria-label="Switch theme"></button>
+      <a class="nx-btn lnk" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
+      <a class="nx-btn lnk" href="https://app.testovex.com/login">Log in</a>
+      <a class="nx-btn pri" href="#join">Get early access</a>
     </div>
-    <span class="nav-logo-name">Testo<span>vex</span></span>
-  </a>
-  <div class="lp-nav-links" id="lpNavLinks">
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/platform" aria-haspopup="true">Platform <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/#demo" role="menuitem"><b>See it in action</b><span>Watch a real test run, start to finish</span></a>
-        <a href="/platform#features" role="menuitem"><b>All features</b><span>Everything in the beta, at a glance</span></a>
-        <a href="/platform#recorder" role="menuitem"><b>Smart recorder</b><span>Click through your app, get a smart-locator test</span></a>
-        <a href="/platform#locator" role="menuitem"><b>Smart locator engine</b><span>9 strategies, tests survive UI change</span></a>
-        <a href="/platform#recording" role="menuitem"><b>Run diagnostics</b><span>Video, screenshots and traces</span></a>
-        <a href="/platform#collaboration" role="menuitem"><b>Version history</b><span>Rollback and project milestones</span></a>
-        <a href="/platform#cli" role="menuitem"><b>CLI &amp; CI/CD</b><span>Run from any pipeline</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/agents" aria-haspopup="true">Agents <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/agents#agents" role="menuitem"><b>All agents</b><span>What runs on every test run</span></a>
-        <a href="/agents#a-author" role="menuitem"><b>Test Author</b><span>Tests from Jira stories and API specs</span></a>
-        <a href="/agents#a-autofix" role="menuitem"><b>Autofix</b><span>Apply, re-run, keep only if it passes</span></a>
-        <a href="/agents#a-heal" role="menuitem"><b>Self-Healing</b><span>A new locator proposed from the live page</span></a>
-        <a href="/agents#a-triage" role="menuitem"><b>Failure Triage</b><span>Why each test failed, sorted automatically</span></a>
-        <a href="/agents#a-bugs" role="menuitem"><b>Bug Reporter</b><span>Jira bugs drafted for your approval</span></a>
-        <a href="/agents#a-release" role="menuitem"><b>Release Readiness</b><span>A go/no-go for every project</span></a>
-        <a href="/agents#a-flaky" role="menuitem"><b>Flaky detection &amp; quarantine</b><span>Unreliable tests flagged, builds trusted</span></a>
-        <a href="/agents#a-inbox" role="menuitem"><b>Agent Inbox</b><span>Everything needing a human, in one place</span></a>
-        <a href="/agents#a-live" role="menuitem"><b>Agents Live</b><span>Watch the agents work on every run</span></a>
-        <a href="/agents#a-doctor" role="menuitem"><b>Environment Doctor</b><span>Checks your app is up before a run</span></a>
-        <a href="/agents#a-ask" role="menuitem"><b>Ask Your Tests</b><span>Plain-English questions about your tests</span></a>
-        <a href="/agents#a-time" role="menuitem"><b>Time Saved</b><span>Hours the agents gave back</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/coverage" aria-haspopup="true">Coverage <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/coverage#generate" role="menuitem"><b>Generate your way</b><span>UI, API or both: generate, record or build</span></a>
-        <a href="/coverage#g-ui" role="menuitem"><b>No-code UI journeys</b><span>Record, generate or build browser flows</span></a>
-        <a href="/coverage#g-api" role="menuitem"><b>No-code API checks</b><span>curl, Postman or OpenAPI in, tests out</span></a>
-        <a href="/coverage#g-mix" role="menuitem"><b>Full-stack journeys</b><span>UI + API in one test case</span></a>
-        <a href="/coverage#g-quality" role="menuitem"><b>Quality checks</b><span>Accessibility, performance, visual</span></a>
-        <a href="/coverage#f-data" role="menuitem"><b>Data-driven runs</b><span>One flow, many rows: CSV, Excel, JSON or generated</span></a>
-        <a href="/coverage#f-blueprint" role="menuitem"><b>AI scenarios from requirements</b><span>Blueprint: AI drafts automation from a user story</span></a>
-        <a href="/coverage#f-url" role="menuitem"><b>AI from any URL</b><span>Paste a page, AI drafts wider coverage</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/leaders" aria-haspopup="true">For Leaders <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/leaders#org-demo" role="menuitem"><b>Org dashboards</b><span>Release readiness, automation value, failures</span></a>
-        <a href="/leaders#f-library" role="menuitem"><b>Component library</b><span>One approved flow, shared by every project</span></a>
-        <a href="/leaders#security" role="menuitem"><b>Security &amp; governance</b><span>Isolation, roles and locked credentials</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn active" href="/pricing" aria-haspopup="true">Pricing <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/pricing#pricing" role="menuitem"><b>Plans</b><span>Starter, Team, Business and Enterprise</span></a>
-        <a href="/pricing#roi" role="menuitem"><b>ROI calculator</b><span>What your QA team's time is worth</span></a>
-      </div>
-    </div>
-    <div class="lp-dd">
-      <a class="lp-dd-btn" href="/roadmap" aria-haspopup="true">Roadmap &amp; FAQ <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <div class="lp-dd-menu" role="menu">
-        <a href="/roadmap#roadmap" role="menuitem"><b>Roadmap</b><span>What is coming after beta</span></a>
-        <a href="/roadmap#faq" role="menuitem"><b>FAQ</b><span>Questions QA leaders and security teams ask</span></a>
-        <a href="https://app.testovex.com/docs/steps/" role="menuitem"><b>Step reference</b><span>Every step type, with examples</span></a>
-        <a href="https://app.testovex.com/docs/cli/" role="menuitem"><b>CLI guide</b><span>Install, run, rerun and CI gating</span></a>
-      </div>
-    </div>
+    <button class="nx-menu" id="nxMenu" type="button" aria-expanded="false" aria-controls="nxLinks">Menu</button>
   </div>
-  <div class="nav-actions">
-    <a class="nav-login" href="https://app.testovex.com/login">Log in</a>
-    <a class="nav-btn nav-contact" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    <a class="nav-btn nav-cta" href="#beta">Get started <span aria-hidden="true">→</span></a>
-    <button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="lpMobile">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <div class="lp-mobile" id="lpMobile" hidden>
-    <div class="lp-m-group">Platform</div>
-    <a href="/#demo">See it in action</a>
-    <a href="/platform#features">All features</a>
-    <a href="/platform#recorder">Smart recorder</a>
-    <a href="/platform#locator">Smart locator engine</a>
-    <a href="/platform#recording">Run diagnostics</a>
-    <a href="/platform#collaboration">Version history</a>
-    <a href="/platform#cli">CLI &amp; CI/CD</a>
-    <div class="lp-m-group">Agents</div>
-    <a href="/agents#agents">All agents</a>
-    <a href="/agents#a-author">Test Author</a>
-    <a href="/agents#a-autofix">Autofix</a>
-    <a href="/agents#a-heal">Self-Healing</a>
-    <a href="/agents#a-triage">Failure Triage</a>
-    <a href="/agents#a-bugs">Bug Reporter</a>
-    <a href="/agents#a-release">Release Readiness</a>
-    <a href="/agents#a-flaky">Flaky detection &amp; quarantine</a>
-    <a href="/agents#a-inbox">Agent Inbox</a>
-    <a href="/agents#a-live">Agents Live</a>
-    <a href="/agents#a-doctor">Environment Doctor</a>
-    <a href="/agents#a-ask">Ask Your Tests</a>
-    <a href="/agents#a-time">Time Saved</a>
-    <div class="lp-m-group">Coverage</div>
-    <a href="/coverage#generate">Generate your way</a>
-    <a href="/coverage#g-ui">No-code UI journeys</a>
-    <a href="/coverage#g-api">No-code API checks</a>
-    <a href="/coverage#g-mix">Full-stack journeys</a>
-    <a href="/coverage#g-quality">Quality checks</a>
-    <a href="/coverage#f-data">Data-driven runs</a>
-    <a href="/coverage#f-blueprint">AI scenarios from requirements</a>
-    <a href="/coverage#f-url">AI from any URL</a>
-    <div class="lp-m-group">For Leaders</div>
-    <a href="/leaders#org-demo">Org dashboards</a>
-    <a href="/leaders#f-library">Component library</a>
-    <a href="/leaders#security">Security &amp; governance</a>
-    <div class="lp-m-group">More</div>
-    <a href="/pricing#pricing">Pricing</a>
-    <a href="/pricing#roi">ROI calculator</a>
-    <a href="/roadmap#roadmap">Roadmap</a>
-    <a href="/roadmap#faq">FAQ</a>
-    <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-    <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-    <div class="lp-m-actions">
-      <a class="nav-btn nav-cta" href="#beta">Get started →</a>
-      <a class="lp-m-login" href="https://app.testovex.com/login">Log in</a>
-      <a class="lp-m-login" href="mailto:hello@testovex.com?subject=Testovex%20Inquiry">Contact us</a>
-    </div>
-  </div>
-</nav>
+</header>
 
-<main class="pn">
-<section class="pg-hero">
-  <div class="pg-crumb"><a href="/">Home</a> / Plans</div>
-  <h1>Pick the plan that fits how you release.</h1>
-  <p>One price per organisation, with no per-seat surprises. Every plan includes the recorder, Playwright runs and run diagnostics. Bigger plans add more agents, more speed and more control.</p>
-  <div class="pg-actions">
-    <a class="pg-btn primary" href="#beta">Get early access →</a>
-    <a class="pg-btn ghost" href="#compare">Compare every feature</a>
-    <a class="pg-btn ghost" href="#roi">Estimate your ROI</a>
-  </div>
-</section>
-
-<div id="pricing"></div>
-<section class="pn-section" id="plans">
+<main>
+<section class="ph"><div class="wrap"><span class="eyebrow"><i></i> Plans &amp; pricing</span><h1>Pick the plan that <em>fits how you release.</em></h1><p class="lede">One price per organisation, with no per-seat surprises. Every plan includes the recorder, Testovex runs and run diagnostics. Bigger plans add more agents, more speed and more control.</p><div class="acts"><a class="btn btn-primary btn-lg" href="#join">Get early access</a><a class="btn btn-ghost btn-lg" href="#compare">Compare every feature</a></div><div class="chips"><span class="chip">Free during beta</span><span class="chip">Beta founders: 40% off year one</span></div></div></section><div class="pn"><a id="pricing" aria-hidden="true"></a><section class="pn-section" id="plans">
   <div class="pn-inner">
     <div class="pn-eyebrow">Plans</div>
     <div class="pn-h2">Start small. Grow without switching tools.</div>
@@ -297,56 +83,13 @@
       <button class="pr-seg-btn" data-period="y" role="tab" aria-selected="false">Annual <span class="pr-seg-save">−17%</span></button>
     </div></div>
     <div class="pn-cards">
-<div class="pn-card"><div class="pn-name">Starter</div><div class="pn-who">Try automation on one product with a small team.</div><div class="pn-price"><span class="pr-amt" data-m="$49" data-h="$44" data-y="$41">$49</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $264 / 6 mo" data-y="billed $490 / year"></div><a class="pn-btn pb-g" href="#beta">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>3 / 5</b></div><div class="pn-kv"><span>Tests per project</span><b>50</b></div><div class="pn-kv"><span>Components per project</span><b>25</b></div><div class="pn-kv"><span>Runs per day</span><b>50</b></div><div class="pn-kv"><span>Concurrent runs</span><b>2</b></div><div class="pn-kv"><span>Visual baselines</span><b>25</b></div><div class="pn-kv"><span>Alert channels</span><b>1</b></div><div class="pn-kv"><span>Analytics and audit</span><b>7 days</b></div></div><div class="pn-agents"><b>4 of 12 agents</b>Failure Triage, Environment Doctor, Flaky Test detection, Time Saved.</div><ul class="pn-ups"><li>Chrome recorder and Playwright runs</li><li>Components with version history</li><li>CI/CD (CLI and API), org dashboard, audit export</li><li>API Testing as an add-on (+$29)</li></ul></div>
-<div class="pn-card hot"><div class="pn-badge">Most popular</div><div class="pn-name">Team</div><div class="pn-who">A QA team that runs tests every day.</div><div class="pn-price"><span class="pr-amt" data-m="$199" data-h="$179" data-y="$166">$199</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $1074 / 6 mo" data-y="billed $1990 / year"></div><a class="pn-btn pb-p" href="#beta">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>10 / 20</b></div><div class="pn-kv"><span>Tests per project</span><b>350</b></div><div class="pn-kv"><span>Components per project</span><b>150</b></div><div class="pn-kv"><span>Runs per day</span><b>250</b></div><div class="pn-kv"><span>Concurrent runs</span><b>5</b></div><div class="pn-kv"><span>Visual baselines</span><b>150</b></div><div class="pn-kv"><span>Alert channels</span><b>3</b></div><div class="pn-kv"><span>Analytics and audit</span><b>30 days</b></div></div><div class="pn-agents"><b>9 of 12 agents</b>Adds Self-Healing, Bug Reporter, Release Readiness, Agent Inbox and Agents Live.</div><ul class="pn-ups"><li class="h">Everything in Starter, plus</li><li>API Testing included ($29 value)</li><li>Private Runners add-on: optional +$99 / mo</li><li>Test Author add-on: optional +$59 / mo</li><li>Extra 5 concurrent runs: +$79 / mo</li></ul></div>
-<div class="pn-card"><div class="pn-name">Business</div><div class="pn-who">Whole QA organisations that need control and speed.</div><div class="pn-price"><span class="pr-amt" data-m="$599" data-h="$539" data-y="$499">$599</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $3234 / 6 mo" data-y="billed $5990 / year"></div><a class="pn-btn pb-g" href="#beta">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>30 / 75</b></div><div class="pn-kv"><span>Tests per project</span><b>1,000</b></div><div class="pn-kv"><span>Components per project</span><b>500</b></div><div class="pn-kv"><span>Runs per day</span><b>1,000</b></div><div class="pn-kv"><span>Concurrent runs</span><b>15</b></div><div class="pn-kv"><span>Visual baselines</span><b>500</b></div><div class="pn-kv"><span>Alert channels</span><b>10</b></div><div class="pn-kv"><span>Analytics and audit</span><b>90 days</b></div></div><div class="pn-agents"><b>All 12 agents</b>Adds Autofix, Test Author and Ask Your Tests.</div><ul class="pn-ups"><li class="h">Everything in Team, plus</li><li>2 Private Runners included, plus API Testing</li><li>Extra Private Runners: +$79 / mo</li><li>90-day analytics and audit logs, priority support</li><li>Two white-glove onboarding sessions</li></ul></div>
+<div class="pn-card"><div class="pn-name">Starter</div><div class="pn-who">Try automation on one product with a small team.</div><div class="pn-price"><span class="pr-amt" data-m="$49" data-h="$44" data-y="$41">$49</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $264 / 6 mo" data-y="billed $490 / year"></div><a class="pn-btn pb-g" href="#join">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>3 / 5</b></div><div class="pn-kv"><span>Tests per project</span><b>50</b></div><div class="pn-kv"><span>Components per project</span><b>25</b></div><div class="pn-kv"><span>Runs per day</span><b>50</b></div><div class="pn-kv"><span>Concurrent runs</span><b>2</b></div><div class="pn-kv"><span>Visual baselines</span><b>25</b></div><div class="pn-kv"><span>Alert channels</span><b>1</b></div><div class="pn-kv"><span>Analytics and audit</span><b>7 days</b></div></div><div class="pn-agents"><b>4 of 12 agents</b>Failure Triage, Environment Doctor, Flaky Test detection, Time Saved.</div><ul class="pn-ups"><li>Chrome recorder and Testovex runs</li><li>Components with version history</li><li>CI/CD (CLI and API), org dashboard, audit export</li><li>API Testing as an add-on (+$29)</li></ul></div>
+<div class="pn-card hot"><div class="pn-badge">Most popular</div><div class="pn-name">Team</div><div class="pn-who">A QA team that runs tests every day.</div><div class="pn-price"><span class="pr-amt" data-m="$199" data-h="$179" data-y="$166">$199</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $1074 / 6 mo" data-y="billed $1990 / year"></div><a class="pn-btn pb-p" href="#join">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>10 / 20</b></div><div class="pn-kv"><span>Tests per project</span><b>350</b></div><div class="pn-kv"><span>Components per project</span><b>150</b></div><div class="pn-kv"><span>Runs per day</span><b>250</b></div><div class="pn-kv"><span>Concurrent runs</span><b>5</b></div><div class="pn-kv"><span>Visual baselines</span><b>150</b></div><div class="pn-kv"><span>Alert channels</span><b>3</b></div><div class="pn-kv"><span>Analytics and audit</span><b>30 days</b></div></div><div class="pn-agents"><b>9 of 12 agents</b>Adds Self-Healing, Bug Reporter, Release Readiness, Agent Inbox and Agents Live.</div><ul class="pn-ups"><li class="h">Everything in Starter, plus</li><li>API Testing included ($29 value)</li><li>Private Runners add-on: optional +$99 / mo</li><li>Test Author add-on: optional +$59 / mo</li><li>Extra 5 concurrent runs: +$79 / mo</li></ul></div>
+<div class="pn-card"><div class="pn-name">Business</div><div class="pn-who">Whole QA organisations that need control and speed.</div><div class="pn-price"><span class="pr-amt" data-m="$599" data-h="$539" data-y="$499">$599</span><span class="pr-per">/ mo</span></div><div class="pn-billed pr-billed" data-m="" data-h="billed $3234 / 6 mo" data-y="billed $5990 / year"></div><a class="pn-btn pb-g" href="#join">Start free</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>30 / 75</b></div><div class="pn-kv"><span>Tests per project</span><b>1,000</b></div><div class="pn-kv"><span>Components per project</span><b>500</b></div><div class="pn-kv"><span>Runs per day</span><b>1,000</b></div><div class="pn-kv"><span>Concurrent runs</span><b>15</b></div><div class="pn-kv"><span>Visual baselines</span><b>500</b></div><div class="pn-kv"><span>Alert channels</span><b>10</b></div><div class="pn-kv"><span>Analytics and audit</span><b>90 days</b></div></div><div class="pn-agents"><b>All 12 agents</b>Adds Autofix, Test Author and Ask Your Tests.</div><ul class="pn-ups"><li class="h">Everything in Team, plus</li><li>2 Private Runners included, plus API Testing</li><li>Extra Private Runners: +$79 / mo</li><li>90-day analytics and audit logs, priority support</li><li>Two white-glove onboarding sessions</li></ul></div>
 <div class="pn-card"><div class="pn-name">Enterprise</div><div class="pn-who">Large companies with security and compliance needs.</div><div class="pn-price"><span class="pr-amt" style="font-size:30px">Custom</span></div><div class="pn-billed">Tailored to your scale</div><a class="pn-btn pb-g" href="mailto:hello@testovex.com?subject=Testovex%20Enterprise">Contact sales</a><div class="pn-key"><div class="pn-kv"><span>Projects / users</span><b>Unlimited</b></div><div class="pn-kv"><span>Tests per project</span><b>Unlimited</b></div><div class="pn-kv"><span>Components per project</span><b>Unlimited</b></div><div class="pn-kv"><span>Runs per day</span><b>Custom</b></div><div class="pn-kv"><span>Concurrent runs</span><b>30+ custom</b></div><div class="pn-kv"><span>Visual baselines</span><b>Unlimited</b></div><div class="pn-kv"><span>Alert channels</span><b>Unlimited</b></div><div class="pn-kv"><span>Analytics and audit</span><b>1 year+</b></div></div><div class="pn-agents"><b>All 12 agents</b>With a say in what we build next.</div><ul class="pn-ups"><li class="h">Everything in Business, plus</li><li>Self-hosted option (SSO / SAML on the roadmap)</li><li>Security review and custom integrations</li><li>SLA and a dedicated success manager</li><li>Private Runners included</li></ul></div>
     </div>
   </div>
 </section>
-
-<section class="pn-section" id="upgrade">
-  <div class="pn-inner">
-    <div class="pn-eyebrow">Why move up</div>
-    <div class="pn-h2">Each step costs 3&times; to 4&times; more, and most limits grow by 3&times; to 6&times;</div>
-    <p class="pn-sub">Capacity grows as fast as the price or faster, the add-ons you would buy anyway are included, and the cost per daily run keeps falling.</p>
-    <div class="pn-pick" style="grid-template-columns:repeat(3,1fr)">
-      <div class="pn-pk"><b>Starter &rarr; Team <em>$49 &rarr; $199</em></b>
-        <em>4&times;</em> the people (5 &rarr; 20)<br>
-        <em>5&times;</em> the daily runs (50 &rarr; 250)<br>
-        <em>7&times;</em> the tests per project (50 &rarr; 350)<br>
-        <em>2.5&times;</em> the runs at once (2 &rarr; 5)<br>
-        <em>3&times;</em> the alert channels (1 &rarr; 3)<br>
-        <em>6&times;</em> the visual baselines per project (25 &rarr; 150)<br>
-        <em>+5 agents</em>: Self-Healing, Bug Reporter, Release Readiness, Agent Inbox, Agents Live<br>
-        API Testing included (a $29 add-on on Starter)<br>
-        30 days of analytics and audit log instead of 7</div>
-      <div class="pn-pk"><b>Team &rarr; Business <em>$199 &rarr; $599</em></b>
-        <em>3.75&times;</em> the people (20 &rarr; 75)<br>
-        <em>4&times;</em> the daily runs (250 &rarr; 1,000)<br>
-        <em>2.9&times;</em> the tests per project (350 &rarr; 1,000)<br>
-        <em>3&times;</em> the runs at once (5 &rarr; 15)<br>
-        <em>3.3&times;</em> the alert channels (3 &rarr; 10)<br>
-        <em>3.3&times;</em> the visual baselines per project (150 &rarr; 500)<br>
-        <em>+3 agents</em>: Autofix, Test Author, Ask Your Tests, so all 12<br>
-        2 Private Runners included<br>
-        90 days of analytics and audit log, priority support</div>
-      <div class="pn-pk"><b>Business &rarr; Enterprise <em>Custom</em></b>
-        No caps on people, projects, tests or visual baselines<br>
-        Runs per day and runs at once sized to your load (30+)<br>
-        1 year or more of analytics and audit log<br>
-        Private Runners without a seat limit<br>
-        Unlimited alert channels<br>
-        SLA, a dedicated success manager, security review and a self-hosted option</div>
-    </div>
-    <div class="pn-pick" style="grid-template-columns:repeat(3,1fr);margin-top:14px">
-      <div class="pn-pk"><b>Starter</b>$0.98 per daily run, when fully used.</div>
-      <div class="pn-pk"><b>Team</b>$0.80 per daily run. API Testing ($29 value) included.</div>
-      <div class="pn-pk"><b>Business</b>$0.60 per daily run. API Testing and 2 Private Runners included.</div>
-    </div>
-  </div>
-</section>
-
 <section class="pn-section">
   <div class="pn-inner">
     <div class="pn-eyebrow">Which plan is for me?</div>
@@ -358,12 +101,9 @@
     </div>
   </div>
 </section>
-
 <section class="pn-section" id="compare">
   <div class="pn-inner">
-    <div class="pn-eyebrow">Compare plans</div>
-    <div class="pn-h2">Every feature, side by side</div>
-    <p class="pn-sub">Scroll sideways on a small screen. The first column stays in place.</p>
+    <details class="fold" id="cmpFold"><summary><span>Compare every feature, side by side</span><small>Limits, agents, security and add-ons for all four plans</small></summary>
     <div class="cm-wrap">
     <table class="cm">
       <thead><tr>
@@ -410,7 +150,7 @@
 <tr><th scope="row">Self-hosted option</th><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">Security review</th><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-n" aria-label="Not included">—</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr class="cm-group"><th colspan="5">Platform and integrations</th></tr>
-<tr><th scope="row">Chrome recorder, Playwright runs, run diagnostics</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
+<tr><th scope="row">Chrome recorder, Testovex runs, run diagnostics</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">Components and version history</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">CI/CD (CLI and API) and milestones</th><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td><td><span class="cm-y" aria-label="Included">✓</span></td></tr>
 <tr><th scope="row">Run alerts: Slack, Teams, webhook<span class="cm-note">Told when a run fails and when it is green again, with the failed tests and likely cause. One channel is one Slack channel, one Teams channel or one webhook address; messages are not limited.</span></th><td class="cm-t">1 channel</td><td class="cm-t">3 channels</td><td class="cm-t">10 channels</td><td class="cm-t">Unlimited</td></tr>
@@ -428,10 +168,9 @@
       <span><span class="cm-y">✓</span> Included</span><span><span class="cm-n">—</span> Not in this plan</span>
       <span><span class="cm-tag r">Rules</span> predictable, no AI, no AI cost</span>
       <span><span class="cm-tag a">AI · your key</span> uses your own AI provider key</span>
-    </div>
+    </div></details>
   </div>
 </section>
-
 <section class="pn-section">
   <div class="pn-inner">
     <div class="pn-eyebrow">Add-ons</div>
@@ -452,101 +191,10 @@
     </div>
   </div>
 </section>
-
 <section class="roi-section" id="roi">
-  <style>
-    .roi-section { position: relative; z-index: 10; padding: 72px 48px 80px; border-top: 1px solid rgba(255,255,255,0.07); }
-    .roi-inner { max-width: 1160px; margin: 0 auto; }
-    .roi-head { text-align: center; margin-bottom: 40px; }
-    .roi-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #818CF8; margin-bottom: 10px; }
-    .roi-title { font-size: clamp(24px, 2.5vw, 36px); font-weight: 800; letter-spacing: -0.8px; color: #fff; }
-    .roi-title span { color: #818CF8; }
-    .roi-sub { font-size: 15px; color: rgba(255,255,255,0.5); margin-top: 12px; max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.6; }
-
-    /* Five levers grid */
-    .roi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 48px; }
-    @media (max-width: 980px) { .roi-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .roi-grid { grid-template-columns: 1fr; } }
-    .roi-lever { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 20px 18px; display: flex; flex-direction: column; gap: 8px; transition: border-color .2s, transform .15s; }
-    .roi-lever:hover { border-color: rgba(99,102,241,0.35); transform: translateY(-3px); }
-    .roi-lever-icon { font-size: 22px; }
-    .roi-lever-name { font-size: 14px; font-weight: 800; color: #fff; letter-spacing: -0.2px; }
-    .roi-lever-val { font-size: 12.5px; color: rgba(255,255,255,0.55); line-height: 1.5; }
-    .roi-lever-how { font-size: 10.5px; color: rgba(129,140,248,0.85); line-height: 1.45; margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.06); }
-
-    /* Calculator */
-    .roi-calc { background: rgba(30,41,59,0.55); border: 1px solid rgba(99,102,241,0.28); border-radius: 20px; padding: 28px; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; }
-    @media (max-width: 860px) { .roi-calc { grid-template-columns: 1fr; gap: 22px; padding: 22px; } }
-    .roi-calc-title { font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 4px; }
-    .roi-calc-note { font-size: 12px; color: rgba(255,255,255,0.42); margin-bottom: 20px; line-height: 1.5; }
-    .roi-field { margin-bottom: 16px; }
-    .roi-field label { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.7); margin-bottom: 7px; }
-    .roi-field label .roi-fval { color: #A5B4FC; font-weight: 700; }
-    .roi-input { width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 9px; padding: 9px 12px; color: #fff; font-size: 14px; font-family: inherit; outline: none; transition: border-color .2s; }
-    .roi-input:focus { border-color: #6366F1; }
-    .roi-select { width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 9px; padding: 9px 12px; color: #fff; font-size: 14px; font-family: inherit; outline: none; }
-    .roi-select option { background: #1E293B; color: #fff; }
-    .roi-range { width: 100%; accent-color: #6366F1; margin-top: 2px; }
-
-    .roi-results { background: linear-gradient(160deg, rgba(49,46,129,0.4), rgba(30,41,59,0.3)); border: 1px solid rgba(99,102,241,0.25); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
-    .roi-hero-stat { text-align: center; padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .roi-hero-num { font-size: 40px; font-weight: 900; letter-spacing: -1.5px; color: #6EE7B7; line-height: 1; }
-    .roi-hero-lbl { font-size: 12px; color: rgba(255,255,255,0.55); margin-top: 8px; }
-    .roi-hero-sub { font-size: 12px; color: #A5B4FC; font-weight: 600; margin-top: 4px; }
-    .roi-mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
-    .roi-mini { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 12px 10px; text-align: center; }
-    .roi-mini-num { font-size: 17px; font-weight: 800; color: #fff; letter-spacing: -0.5px; }
-    .roi-mini-lbl { font-size: 10px; color: rgba(255,255,255,0.42); margin-top: 3px; }
-    .roi-horizon { border-collapse: collapse; width: 100%; font-size: 12.5px; }
-    .roi-horizon th, .roi-horizon td { padding: 7px 8px; text-align: right; border-bottom: 1px solid rgba(255,255,255,0.07); }
-    .roi-horizon th:first-child, .roi-horizon td:first-child { text-align: left; color: rgba(255,255,255,0.55); }
-    .roi-horizon thead th { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; color: rgba(255,255,255,0.4); font-weight: 700; }
-    .roi-horizon td { color: rgba(255,255,255,0.85); }
-    .roi-horizon .roi-net { color: #6EE7B7; font-weight: 700; }
-    .roi-caveat { font-size: 11.5px; color: rgba(255,255,255,0.35); line-height: 1.55; margin-top: 24px; text-align: center; max-width: 780px; margin-left: auto; margin-right: auto; }
-    .roi-caveat a { color: #818CF8; text-decoration: none; }
-  </style>
+  
   <div class="roi-inner">
-    <div class="roi-head">
-      <div class="roi-eyebrow">The ROI</div>
-      <div class="roi-title">Your QA team's time is the <span>real cost</span></div>
-      <p class="roi-sub">Enterprise QA teams lose most of their capacity not to <em>writing</em> tests, but to maintaining brittle ones, debugging failures, and running manual regression. Testovex attacks exactly that waste — across five dimensions.</p>
-    </div>
-
-    <div class="roi-grid">
-      <div class="roi-lever">
-        <div class="roi-lever-icon">💰</div>
-        <div class="roi-lever-name">Financial</div>
-        <div class="roi-lever-val">Reclaim paid hours, avoid new hires as you scale, and cut costly production incidents.</div>
-        <div class="roi-lever-how">Compounded across every lever below</div>
-      </div>
-      <div class="roi-lever">
-        <div class="roi-lever-icon">⚙️</div>
-        <div class="roi-lever-name">Process</div>
-        <div class="roi-lever-val">No duplicated effort across teams. Standardized, governed testing. Bugs caught before release.</div>
-        <div class="roi-lever-how">Reusable components · org RBAC · CI/CD quality gates</div>
-      </div>
-      <div class="roi-lever">
-        <div class="roi-lever-icon">🧑‍💻</div>
-        <div class="roi-lever-name">Effort</div>
-        <div class="roi-lever-val">Analysts build tests without code. Fix a flow once, every test inherits it. Triage in minutes, not hours.</div>
-        <div class="roi-lever-how">No-code recorder · components · run diagnostics</div>
-      </div>
-      <div class="roi-lever">
-        <div class="roi-lever-icon">⏱️</div>
-        <div class="roi-lever-name">Timeline</div>
-        <div class="roi-lever-val">Tests built 3–5× faster. Regression that took days runs in hours. Failures understood at a glance.</div>
-        <div class="roi-lever-how">No-code builder · parallel Playwright execution</div>
-      </div>
-      <div class="roi-lever">
-        <div class="roi-lever-icon">🛡️</div>
-        <div class="roi-lever-name">Stability</div>
-        <div class="roi-lever-val">Tests survive UI changes. Defects caught in CI before production. Instant rollback of test state.</div>
-        <div class="roi-lever-how">Smart locator engine · version history + milestones</div>
-      </div>
-    </div>
-
-    <div class="roi-calc">
+    <details class="fold" id="roiFold"><summary><span>Estimate your ROI</span><small>Plug in your team size and cost to see the value of reclaimed time</small></summary><div style="height:18px"></div><div class="roi-calc">
       <div class="roi-calc-inputs">
         <div class="roi-calc-title">Estimate your ROI</div>
         <div class="roi-calc-note">Plug in your team's numbers. Everything updates live — these become <em>your</em> figures, not ours.</div>
@@ -596,67 +244,45 @@
     </div>
 
     <p class="roi-caveat">
-      Illustrative, model-based figures — not a guarantee. Actual savings depend on your team's current toil level and adoption. Studies show automation teams spend 30–50% of effort just maintaining brittle tests; Testovex conservatively reclaims ~40% of total capacity. The strongest proof is a 30-day pilot. <a href="#beta">Start one free →</a>
-    </p>
+      Illustrative, model-based figures — not a guarantee. Actual savings depend on your team's current toil level and adoption. Studies show automation teams spend 30–50% of effort just maintaining brittle tests; Testovex conservatively reclaims ~40% of total capacity. The strongest proof is a 30-day pilot. <a href="#join">Start one free →</a>
+    </p></details>
+  </div>
+</section></div>
+<section class="cta" id="join">
+  <div class="wrap">
+    <div class="kicker">Limited beta access</div>
+    <h2 class="sec-h">Bring your QA organisation onto one platform</h2>
+    <p class="sec-p">Join the waitlist. Beta is free, and early members get direct access to the founder.</p>
+    <form class="wl" data-join novalidate>
+      <label class="sr" for="jemail">Work email</label>
+      <input id="jemail" type="email" placeholder="Work email" autocomplete="email" required />
+      <button class="btn btn-primary" type="submit">Get early access</button>
+    </form>
+    <p class="ok" data-join-ok role="status"></p>
+    <p class="hint">No credit card required. By joining you agree to our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-of-use">Terms of Use</a>. Unsubscribe any time.</p>
   </div>
 </section>
-
-<section class="cta-section" id="beta">
-  <div class="section-eyebrow" style="margin-bottom:12px;">Limited beta access</div>
-  <h2 class="cta-title">Ready to transform your QA team?</h2>
-  <p class="cta-sub">Join the waitlist and be among the first to experience enterprise test automation done right.</p>
-
-  <form class="cta-form" id="ctaForm">
-    <input type="email" id="ctaEmailInput" placeholder="Enter your work email" required autocomplete="email" />
-    <button type="submit">Get Early Access →</button>
-  </form>
-  <p class="cta-note">Free during beta · No credit card required · Unsubscribe anytime</p>
-
-  <div class="cta-success" id="ctaSuccess" style="margin-top: 12px;">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
-    You're on the list! We'll review and send your invite soon.
-  </div>
-</section>
-
-
 </main>
 
-<footer class="site-footer">
-  <div class="sf-inner">
-    <div class="sf-brand">
-      <a class="sf-logo" href="/">Testo<span>vex</span></a>
-      <p>No-code, Playwright-backed test automation for ACOE teams. Record, run and fix tests, with agents that explain every failure.</p>
-      <div class="socials">
-        <a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a>
+<footer class="nx-foot">
+  <div class="nx-fin">
+    <div class="nx-fgrid">
+      <div>
+        <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
+        <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
       </div>
+      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
     </div>
-    <div class="sf-col">
-      <h5>Product</h5>
-      <a href="/platform">Platform</a>
-      <a href="/agents">Agents</a>
-      <a href="/coverage">Coverage</a>
-      <a href="/leaders">For Leaders</a>
-    </div>
-    <div class="sf-col">
-      <h5>Company</h5>
-      <a href="/pricing">Pricing</a>
-      <a href="/roadmap">Roadmap &amp; FAQ</a>
-      <a href="mailto:hello@testovex.com">Contact us</a>
-      <a href="#beta">Join the beta</a>
-    </div>
-    <div class="sf-col">
-      <h5>Resources</h5>
-      <a href="https://app.testovex.com/docs/steps/">Step reference</a>
-      <a href="https://app.testovex.com/docs/cli/">CLI guide</a>
-      <a href="/privacy-policy">Privacy Policy</a>
-      <a href="/terms-of-use">Terms of Use</a>
-    </div>
+    <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
   </div>
-  <div class="sf-bottom">© 2026 Puneet Kamboj · Testovex. All rights reserved. · <a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
 </footer>
 
-<script src="assets/site.js?v=9fe1d19e" defer></script>
-<script src="/assets/chatbot.js?v=6" defer></script>
+<script src="/assets/shell.js?v=3" defer></script>
+<script src="/assets/join.js?v=1" defer></script>
+<script src="/assets/site.js?v=9fe1d19e" defer></script>
+<script>(function(){function o(){var h=location.hash.slice(1),m={compare:"cmpFold",roi:"roiFold"},d=m[h]&&document.getElementById(m[h]);if(d){d.open=true;setTimeout(function(){d.scrollIntoView()},30)}}window.addEventListener("hashchange",o);document.addEventListener("DOMContentLoaded",o)})();</script>
+<script src="/assets/chatbot.js?v=8" defer></script>
 </body>
 </html>
