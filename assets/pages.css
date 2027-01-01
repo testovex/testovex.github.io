@@ -117,3 +117,10 @@ html[data-theme="dark"] .ph::before{content:"";position:absolute;inset:0 0 auto 
 .pg section.ph + section.alt{padding-top:56px}
 @media(max-width:640px){.pg section.ph{padding:40px 0 16px}.pg section.ph + section{padding-top:32px}}
 .ph h1{text-wrap:balance}
+
+/* Agents: cost and control */
+.costmap{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.costmap>div>b{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--faint)}
+.costmap .chips{justify-content:flex-start;margin-top:12px}
+.chip.key{background:transparent;border:1px solid var(--line-strong);color:var(--text)}
+@media(max-width:800px){.costmap{grid-template-columns:1fr}}

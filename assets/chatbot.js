@@ -12,6 +12,8 @@
 
   var MAIL = 'hello@testovex.com';
   var KB = [
+    { k: ['agent cost', 'ai costs', 'agents add ai', 'ai charges', 'per run', 'per-run', 'token bill', 'token bills', 'llm bill', 'are agents free', 'does ai cost', 'ai usage cost', 'extra cost', 'hidden cost', 'agents cost', 'ai cost', 'token cost', 'tokens', 'llm cost', 'per run cost', 'byok', 'own key', 'api key cost', 'openai', 'anthropic', 'ai bill', 'do agents cost'],
+      a: 'Most agents use fixed rules, not an AI model, so they add no AI cost: Failure Triage, Self-Healing, Autofix, Flaky detection, Environment Doctor, Bug Reporter and Release Readiness. Running tests costs no tokens either. Test Author, Ask Your Tests and generating tests from a URL or user story use your own OpenAI or Anthropic key, so your provider bills that usage, not Testovex. Anything an AI drafts waits for a person to approve it, and AI can be switched off for the organisation.', links: [['Agents and cost', '/agents#cost']] },
     { k: ['test author', 'testauthor', 'author agent', 'draft tests', 'tests from jira', 'tests from stories', 'jira stories', 'coverage keeps up'],
       a: 'Test Author is an agent that drafts test cases for you from your Jira stories and from API specs (OpenAPI, Postman, curl), and keeps coverage in step with what is in production. Each test is linked to its story and release, a changed story drafts only the new tests, tests are flagged for review when a story leaves a version, and duplicates are caught. Drafts use your own AI key and land in your Agent Inbox. Nothing counts until a person approves it. It is an optional add-on on Team (+$59/mo) and included from Business.',
       links: [['Agents', '/agents'], ['Pricing', '/pricing']] },
@@ -20,7 +22,7 @@
     { k: ['self healing', 'self-healing', 'self heal', 'self-heal', 'healing', 'heal a locator', 'broken locator', 'locator fix'],
       a: 'When a locator breaks, Self-Healing looks at the live page, finds the element that best matches, and proposes a replacement with a confidence score. You apply it in one click or undo it just as fast. Nothing changes until you say so. Self-Healing is available on Team and above.', links: [['Agents', '/agents']] },
     { k: ['failure triage', 'triage', 'why did my test fail', 'root cause', 'failure cause', 'failure analysis'],
-      a: 'Failure Triage sorts every failed run automatically: a real product bug, a changed element, a timing problem, or an environment issue. You see the likely cause and the next step on the run itself, with an optional plain-English summary that uses your own AI key. It is included on every plan.', links: [['Agents', '/agents']] },
+      a: 'Failure Triage sorts every failed run automatically: a real product bug, a changed element, a timing problem, or an environment issue. You see the likely cause and the next step on the run itself. It is included on every plan.', links: [['Agents', '/agents']] },
     { k: ['bug reporter', 'jira bug', 'jira ticket', 'create jira', 'raise a bug', 'file a bug', 'failed test to jira'],
       a: 'When a failure looks like a real product bug, Bug Reporter drafts the Jira ticket for you: the failing step, the error, and a link to the run with its video and trace. You review and approve before anything is sent. Jira credentials are stored encrypted, per project. Bug Reporter is available on Team and above.', links: [['Agents', '/agents']] },
     { k: ['environment doctor', 'env doctor', 'app is down', 'false failures', 'run anyway', 'pre run check', 'is my app up'],

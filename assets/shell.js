@@ -26,6 +26,18 @@
       tb.title = tb.getAttribute('aria-label');
     };
     paint();
+    // No saved choice: keep following the system setting, including if it changes after the page loads.
+    try {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var follow = function () {
+        var saved = null; try { saved = localStorage.getItem('tvx_theme'); } catch (e) {}
+        if (saved === 'dark' || saved === 'light') return;
+        document.documentElement.setAttribute('data-theme', mq.matches ? 'dark' : 'light');
+        paint();
+      };
+      if (mq.addEventListener) mq.addEventListener('change', follow); else if (mq.addListener) mq.addListener(follow);
+      follow();
+    } catch (e) {}
     tb.addEventListener('click', function () {
       var n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', n);
@@ -70,7 +82,7 @@
   function load() {
     if (started) return; started = true;
     var s = document.createElement('script');
-    s.src = '/assets/chatbot.min.js?v=11'; s.defer = true;
+    s.src = '/assets/chatbot.min.js?v=13'; s.defer = true;
     document.body.appendChild(s);
   }
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
