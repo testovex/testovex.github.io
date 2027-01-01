@@ -70,7 +70,7 @@
   function load() {
     if (started) return; started = true;
     var s = document.createElement('script');
-    s.src = '/assets/chatbot.min.js?v=10'; s.defer = true;
+    s.src = '/assets/chatbot.min.js?v=11'; s.defer = true;
     document.body.appendChild(s);
   }
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });

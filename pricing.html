@@ -257,7 +257,7 @@
     <p class="sec-p">Join the waitlist. Beta is free, and early members get direct access to the founder.</p>
     <form class="wl" data-join novalidate>
       <label class="sr" for="jemail">Work email</label>
-      <input id="jemail" type="email" placeholder="Work email" autocomplete="email" required />
+      <input name="email" id="jemail" type="email" placeholder="Work email" autocomplete="email" required />
       <button class="btn btn-primary" type="submit">Get early access</button>
     </form>
     <p class="ok" data-join-ok role="status"></p>
@@ -281,7 +281,7 @@
   </div>
 </footer>
 
-<script src="/assets/shell.min.js?v=1" defer></script>
+<script src="/assets/shell.min.js?v=2" defer></script>
 <script src="/assets/join.min.js?v=1" defer></script>
 <script src="/assets/site.min.js?v=1" defer></script>
 <script>(function(){function o(){var h=location.hash.slice(1),m={compare:"cmpFold",roi:"roiFold"},d=m[h]&&document.getElementById(m[h]);if(d){d.open=true;setTimeout(function(){d.scrollIntoView()},30)}}window.addEventListener("hashchange",o);document.addEventListener("DOMContentLoaded",o)})();</script>

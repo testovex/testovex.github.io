@@ -416,7 +416,7 @@
     var log = el('div', 'log'); log.setAttribute('role', 'log'); log.setAttribute('aria-live', 'polite');
     var note = el('div', 'n'), noteText = el('span', null, 'Automated answers from this website. Your messages stay in your browser. Please do not share passwords or secrets.'), tp = el('button', 'tp', 'Talk to a person'); tp.type = 'button'; note.appendChild(noteText); note.appendChild(tp);
     var form = el('form', 'f'), inp = el('input');
-    inp.type = 'text'; inp.placeholder = 'Ask a question'; inp.setAttribute('aria-label', 'Your question'); inp.maxLength = 300; inp.autocomplete = 'off';
+    inp.type = 'text'; inp.id = 'tvx-chat-q'; inp.name = 'question'; inp.placeholder = 'Ask a question'; inp.setAttribute('aria-label', 'Your question'); inp.maxLength = 300; inp.autocomplete = 'off';
     var send = el('button', null, 'Send'); send.type = 'submit'; form.appendChild(inp); form.appendChild(send);
     box.appendChild(h); box.appendChild(log); box.appendChild(note); box.appendChild(form);
     document.body.appendChild(box); document.body.appendChild(btn);
@@ -453,7 +453,7 @@
     function waitlist() {
       var w = el('div', 'wl'), lab = el('label', null, 'Join the beta waitlist');
       lab.setAttribute('for', 'tvx-wl-email'); lab.style.fontWeight = '600';
-      var i = el('input'); i.type = 'email'; i.id = 'tvx-wl-email'; i.placeholder = 'you@company.com'; i.autocomplete = 'email';
+      var i = el('input'); i.type = 'email'; i.id = 'tvx-wl-email'; i.name = 'email'; i.placeholder = 'you@company.com'; i.autocomplete = 'email';
       var b = el('button', null, 'Join waitlist'); b.type = 'button';
       var s = el('small', null, 'We will use your email only to send your beta invite and product updates. You can unsubscribe at any time.');
       var status = el('div'); status.setAttribute('role', 'status');
