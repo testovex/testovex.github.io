@@ -377,9 +377,10 @@
     coverage: ['You are on the coverage page.', [['Types of testing', 'What types of testing do you support?'], ['Browsers', 'Which browsers do you support?'], ['API testing', 'Can I test APIs?']]],
     agents: ['You are on the agents page.', [['Test Author', 'What is Test Author?'], ['Autofix', 'What is Autofix?'], ['Are agents optional?', 'Are the agents optional?']]],
     leaders: ['You are on the page for engineering leaders.', [['For management', 'What is it for management?'], ['Time saved', 'What is Time Saved?'], ['Security', 'Is my data secure?']]],
+    other: ['', [['What is Testovex?', 'What is Testovex?'], ['Do I need to code?', 'Do I need to code?'], ['Pricing', 'How much does it cost?']]],
     roadmap: ['You are on the roadmap page.', [['Roadmap', 'What is on the roadmap?'], ['SOC 2', 'Do you have SOC 2?'], ['SSO', 'Do you support SSO?']]]
   };
-  function pageKey() { var p = (location.pathname || '/').replace(/^\/+|\/+$/g, '').replace(/\.html$/, ''); return Object.prototype.hasOwnProperty.call(PAGES, p) ? p : ''; }
+  function pageKey() { var p = (location.pathname || '/').replace(/^\/+|\/+$/g, '').replace(/\.html$/, ''); return Object.prototype.hasOwnProperty.call(PAGES, p) ? p : (p === '' ? '' : 'other'); }
   function pageUrl() { return location.origin + location.pathname; }
   var DEMO_URL = ''; // set to a calendar link later; when empty, "book a demo" opens a prefilled email instead
 
@@ -558,7 +559,7 @@
     }
     function intro() {
       var hr = new Date().getHours(), gr = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
-      msg(gr + '! I am the Testovex assistant. ' + PAGES[pageKey()][0] + ' Ask me anything about the product, pricing or security. I can also help you choose a plan.'); pageChips();
+      msg(gr + '! I am the Testovex assistant.' + (PAGES[pageKey()][0] ? ' ' + PAGES[pageKey()][0] : '') + ' Ask me anything about the product, pricing or security. I can also help you choose a plan.'); pageChips();
     }
     function newChat() {
       gen++; queue.length = 0; busy = false; typingEl = null; log.innerHTML = ''; hist = []; plan = null; lastEntry = null; greetPrefix = ''; turns = 0; lastQ = ''; shown = 0; myName = '';
@@ -664,9 +665,10 @@
     try {
       var sv = JSON.parse(sessionStorage.getItem(KEY) || 'null');
       if (sv && sv.h && sv.h.length) {
-        restoring = true; sv.h.forEach(function (x) { msg(x[1], x[0]); }); restoring = false;
+        var stale = Object.keys(PAGES).map(function (k) { return PAGES[k][0]; }).filter(Boolean);
+        restoring = true; sv.h.forEach(function (x) { var t = x[1]; stale.forEach(function (p) { t = t.split(' ' + p).join(''); }); msg(t, x[0]); }); restoring = false;
         hist = sv.h.slice(-30); started = true; myName = sv.name || '';
-        log.appendChild(el('div', 'n2', 'Earlier in this chat. You can keep going, or pick a topic for this page:')); pageChips();
+        var cur = PAGES[pageKey()][0]; log.appendChild(el('div', 'n2', 'Earlier in this chat.' + (cur ? ' ' + cur.replace('You are on', 'You are now on') : '') + ' You can keep going, or pick a topic for this page:')); pageChips();
         if (sv.open) open(true);
       }
     } catch (e) { restoring = false; }
