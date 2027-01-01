@@ -38,13 +38,14 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://testovex.com/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://testovex.com/pricing"}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/shell.css?v=6" />
-  <link rel="stylesheet" href="/assets/home.css?v=22" />
-  <link rel="stylesheet" href="/assets/pages.css?v=7" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" /></noscript>
+  <link rel="stylesheet" href="/assets/shell.min.css?v=1" />
+  <link rel="stylesheet" href="/assets/home.min.css?v=1" />
+  <link rel="stylesheet" href="/assets/pages.min.css?v=1" />
   <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
-  <script src="/assets/consent.js?v=2" defer></script>
-  <link rel="stylesheet" href="/assets/pricing.css?v=1" />
+  <script src="/assets/consent.min.js?v=1" defer></script>
+  <link rel="stylesheet" href="/assets/pricing.min.css?v=1" />
 </head>
 <body class="pg">
 <header class="nx-head" id="nxHead">
@@ -75,7 +76,7 @@
 <section class="ph"><div class="wrap"><span class="eyebrow"><i></i> Plans &amp; pricing</span><h1>Pick the plan that <em>fits how you release.</em></h1><p class="lede">One price per organisation, with no per-seat surprises. Every plan includes the recorder, Testovex runs and run diagnostics. Bigger plans add more agents, more speed and more control.</p><div class="acts"><a class="btn btn-primary btn-lg" href="#join">Get early access</a><a class="btn btn-ghost btn-lg" href="#compare">Compare every feature</a></div><div class="chips"><span class="chip">Free during beta</span><span class="chip">Beta founders: 40% off year one</span></div></div></section><div class="pn"><a id="pricing" aria-hidden="true"></a><section class="pn-section" id="plans">
   <div class="pn-inner">
     <div class="pn-eyebrow">Plans</div>
-    <div class="pn-h2">Start small. Grow without switching tools.</div>
+    <h2 class="pn-h2">Start small. Grow without switching tools.</h2>
     <p class="pn-sub">Planned pricing. Free for all beta users while we are in beta.</p>
     <div class="pn-founding"><span class="pn-pill">Beta founders</span><span class="pn-ftxt">Join during beta and <b>lock in 40% off any paid plan for your first year</b>, plus <b>free founder-led onboarding</b>.</span></div>
     <div class="pn-toggle"><div class="pr-seg" id="prSeg" role="tablist" aria-label="Billing period">
@@ -175,7 +176,7 @@
 <section class="pn-section">
   <div class="pn-inner">
     <div class="pn-eyebrow">Add-ons</div>
-    <div class="pn-h2">Extras you can add to a plan</div>
+    <h2 class="pn-h2">Extras you can add to a plan</h2>
     <div class="pn-addons">
       <div class="pn-ad"><h3>🔒 Private Runners</h3><p>Run tests from inside your own network, against apps behind your firewall. Results, screenshots and videos still appear in Testovex, and visual regression runs there too.</p>
         <ul><li>Outbound HTTPS only: no inbound ports, no VPN</li><li>One-time tokens, revocable at any time</li><li>Team: optional +$99 / mo · Business: 2 included · Enterprise: included</li></ul>
@@ -272,18 +273,17 @@
         <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
         <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
       </div>
-      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
-      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
-      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
+      <div><p class="nx-fh">Product</p><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><p class="nx-fh">Company</p><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><p class="nx-fh">Resources</p><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
     </div>
     <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
   </div>
 </footer>
 
-<script src="/assets/shell.js?v=3" defer></script>
-<script src="/assets/join.js?v=1" defer></script>
-<script src="/assets/site.js?v=9fe1d19e" defer></script>
+<script src="/assets/shell.min.js?v=1" defer></script>
+<script src="/assets/join.min.js?v=1" defer></script>
+<script src="/assets/site.min.js?v=1" defer></script>
 <script>(function(){function o(){var h=location.hash.slice(1),m={compare:"cmpFold",roi:"roiFold"},d=m[h]&&document.getElementById(m[h]);if(d){d.open=true;setTimeout(function(){d.scrollIntoView()},30)}}window.addEventListener("hashchange",o);document.addEventListener("DOMContentLoaded",o)})();</script>
-<script src="/assets/chatbot.js?v=9" defer></script>
 </body>
 </html>

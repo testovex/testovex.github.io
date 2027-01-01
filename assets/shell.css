@@ -1,13 +1,13 @@
 /* Testovex shared header and footer. Every rule is scoped to .nx-head / .nx-foot so pages that still use site.css are not affected.
    Colours: dark by default (inner pages); the homepage sets <html data-theme="light|dark">. */
 .nx-head,.nx-foot{
-  --nx-bg:#0B1020; --nx-nav:rgba(11,16,32,.86); --nx-text:#E8EBF7; --nx-muted:#A2ABC8; --nx-faint:#7882A3;
+  --nx-bg:#0B1020; --nx-nav:rgba(11,16,32,.86); --nx-text:#E8EBF7; --nx-muted:#A2ABC8; --nx-faint:#9AA3C0;
   --nx-line:rgba(255,255,255,.09); --nx-line2:rgba(255,255,255,.2); --nx-link:#A5B4FC; --nx-chip:rgba(99,102,241,.16);
   --nx-btn:#4F46E5; --nx-btn-h:#5B54F0; --nx-font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   font-family:var(--nx-font);-webkit-font-smoothing:antialiased;
 }
 html[data-theme="light"] .nx-head,html[data-theme="light"] .nx-foot{
-  --nx-bg:#FFFFFF; --nx-nav:rgba(255,255,255,.9); --nx-text:#0F172A; --nx-muted:#51607B; --nx-faint:#7B879F;
+  --nx-bg:#FFFFFF; --nx-nav:rgba(255,255,255,.9); --nx-text:#0F172A; --nx-muted:#51607B; --nx-faint:#566278;
   --nx-line:#E6E9F2; --nx-line2:#CBD2E1; --nx-link:#4338CA; --nx-chip:#EEF2FF; --nx-btn:#4F46E5; --nx-btn-h:#4338CA;
 }
 .nx-head *,.nx-foot *{box-sizing:border-box}
@@ -31,7 +31,7 @@ html[data-theme="light"] .nx-head,html[data-theme="light"] .nx-foot{
 .nx-foot{background:var(--nx-bg);color:var(--nx-muted);border-top:1px solid var(--nx-line);padding:56px 0 40px;font-size:14.5px;line-height:1.6;position:relative;z-index:2}
 .nx-fin{max-width:1160px;margin:0 auto;padding:0 24px}
 .nx-fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
-.nx-fgrid h4{margin:0 0 14px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--nx-faint);font-weight:600}
+.nx-fgrid h4,.nx-fgrid .nx-fh{display:block;margin:0 0 14px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--nx-faint);font-weight:600}
 .nx-fgrid a{display:block;text-decoration:none;color:var(--nx-muted);padding:4px 0}.nx-fgrid a:hover{color:var(--nx-text)}
 .nx-fgrid p{max-width:300px;margin:14px 0 0}
 .nx-fbrand{display:inline-block!important;padding:0!important;color:var(--nx-text)!important;font-weight:700;font-size:19px;letter-spacing:-.02em}.nx-fbrand i{font-style:normal;color:var(--nx-link)}

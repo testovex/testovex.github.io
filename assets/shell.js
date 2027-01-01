@@ -62,3 +62,18 @@
     b.style.cursor = 'default'; b.style.setProperty('--x', '0');
   });
 })();
+
+/* Assistant: load the chat script only when the visitor starts to use the page (scroll, tap, key), or a few seconds
+   after load. It is large and not needed for the first paint. */
+(function () {
+  var started = false;
+  function load() {
+    if (started) return; started = true;
+    var s = document.createElement('script');
+    s.src = '/assets/chatbot.min.js?v=10'; s.defer = true;
+    document.body.appendChild(s);
+  }
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
+  var kick = function () { setTimeout(load, 5000); };
+  if (document.readyState === 'complete') kick(); else addEventListener('load', kick);
+})();

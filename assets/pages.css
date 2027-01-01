@@ -1,6 +1,6 @@
 /* Testovex inner pages: components used on top of home.css (theme variables, base, buttons, frames, cards). */
 html[data-theme="dark"]{--good:#6EE7B7;--warn:#FBBF24;--bad:#F87171;--code:#0D1430}
-html[data-theme="light"]{--good:#059669;--warn:#B45309;--bad:#DC2626;--code:#F1F4FB}
+html[data-theme="light"]{--good:#047857;--warn:#B45309;--bad:#DC2626;--code:#F1F4FB}
 .pg section{padding:88px 0}
 .pg section.tight{padding:56px 0}
 .pg section.alt{background:var(--bg-alt)}

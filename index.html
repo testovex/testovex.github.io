@@ -44,11 +44,12 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/shell.css?v=6" />
-  <link rel="stylesheet" href="/assets/home.css?v=22" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" /></noscript>
+  <link rel="stylesheet" href="/assets/shell.min.css?v=1" />
+  <link rel="stylesheet" href="/assets/home.min.css?v=1" />
   <!-- Cookie consent: Google Analytics loads only after the visitor accepts -->
-  <script src="/assets/consent.js?v=2" defer></script>
+  <script src="/assets/consent.min.js?v=1" defer></script>
   <script type="application/ld+json" data-vo>{"@context":"https://schema.org","@type":"VideoObject","name":"Testovex: Run a Test and Read the Results","description":"Pick a suite, choose a variable profile, start the run and watch it step by step.","thumbnailUrl":"https://testovex.com/assets/video/run-a-test.jpg","uploadDate":"2027-01-01","duration":"PT0M58S","embedUrl":"https://www.youtube.com/embed/yBbBKvvfwhQ","contentUrl":"https://youtu.be/yBbBKvvfwhQ"}</script>
 </head>
 <body class="nx-home">
@@ -99,7 +100,7 @@
     <div class="frame-wrap">
       <div class="frame">
         <div class="bar"><i></i><i></i><i></i><b>app.testovex.com / org dashboard</b></div>
-        <img src="/assets/home/org-dashboard.webp" width="1800" height="812" alt="Testovex executive scorecard showing pass rate, runs, hours avoided and release readiness by project" fetchpriority="high" />
+        <img src="/assets/home/org-dashboard.webp" srcset="/assets/home/org-dashboard-640.webp 640w, /assets/home/org-dashboard-1200.webp 1200w, /assets/home/org-dashboard.webp 1800w" sizes="(max-width:700px) 100vw, 1078px" width="1800" height="812" alt="Testovex executive scorecard showing pass rate, runs, hours avoided and release readiness by project" fetchpriority="high" />
       </div>
     </div>
   </div>
@@ -107,7 +108,7 @@
 <p class="cap" style="margin:-8px 0 72px;position:relative;z-index:2">Product screenshot with demo data.</p>
 
 
-<section class="vsec alt" id="watch"><div class="wrap"><div class="hd"><div class="kicker">See it in action</div><h2 class="sec-h">A real run, start to finish</h2><p class="sec-p">Pick a suite, start the run on a real browser and read the result, all in under a minute.</p></div><div class="vgrid n1"><figure class="vcard big"><button class="vid" type="button" data-yt="yBbBKvvfwhQ" data-title="Testovex: Run a Test and Read the Results" aria-label="Play video: Run a Test and Read the Results"><img src="/assets/video/run-a-test.jpg" alt="" width="1280" height="720" loading="lazy" /><span class="play" aria-hidden="true"></span><span class="dur">0:58</span></button><figcaption><b>Run a Test and Read the Results</b><span>Pick a suite, choose a variable profile, start the run and watch it step by step.</span><a href="https://youtu.be/yBbBKvvfwhQ" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure></div><p class="cap">Product videos use demo data.</p></div></section>
+<section class="vsec alt" id="watch"><div class="wrap"><div class="hd"><div class="kicker">See it in action</div><h2 class="sec-h">A real run, start to finish</h2><p class="sec-p">Pick a suite, start the run on a real browser and read the result, all in under a minute.</p></div><div class="vgrid n1"><figure class="vcard big"><button class="vid" type="button" data-yt="yBbBKvvfwhQ" data-title="Testovex: Run a Test and Read the Results" aria-label="Play video: Run a Test and Read the Results"><img src="/assets/video/run-a-test.webp" srcset="/assets/video/run-a-test-480.webp 480w, /assets/video/run-a-test.webp 960w" sizes="(max-width:700px) 100vw, 878px" alt="" width="1280" height="720" loading="lazy" /><span class="play" aria-hidden="true"></span><span class="dur" aria-hidden="true" data-d="0:58"></span></button><figcaption><b>Run a Test and Read the Results</b><span>Pick a suite, choose a variable profile, start the run and watch it step by step.</span><a href="https://youtu.be/yBbBKvvfwhQ" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure></div><p class="cap">Product videos use demo data.</p></div></section>
 <section id="platform">
   <div class="wrap">
     <div class="center">
@@ -169,7 +170,7 @@
       </div>
       <div>
         <div class="frame"><div class="bar"><i></i><i></i><i></i><b>test case builder</b></div>
-          <img src="/assets/home/editor.webp" width="1800" height="1012" loading="lazy" alt="Testovex test case builder with an API step and JSON path assertions" /></div>
+          <img src="/assets/home/editor.webp" srcset="/assets/home/editor-640.webp 640w, /assets/home/editor-1200.webp 1200w, /assets/home/editor.webp 1800w" sizes="(max-width:700px) 100vw, 580px" width="1800" height="1012" loading="lazy" alt="Testovex test case builder with an API step and JSON path assertions" /></div>
         <p class="cap">Product screenshot with demo data.</p>
       </div>
     </div>
@@ -177,7 +178,7 @@
     <div class="row flip">
       <div>
         <div class="frame"><div class="bar"><i></i><i></i><i></i><b>agent inbox</b></div>
-          <img src="/assets/home/agent-inbox.webp" width="1800" height="812" loading="lazy" alt="Agent Inbox listing a proposed locator fix, a flaky test and a drafted Jira bug for review" /></div>
+          <img src="/assets/home/agent-inbox.webp" srcset="/assets/home/agent-inbox-640.webp 640w, /assets/home/agent-inbox-1200.webp 1200w, /assets/home/agent-inbox.webp 1800w" sizes="(max-width:700px) 100vw, 580px" width="1800" height="812" loading="lazy" alt="Agent Inbox listing a proposed locator fix, a flaky test and a drafted Jira bug for review" /></div>
         <p class="cap">Product screenshot with demo data.</p>
       </div>
       <div class="txt">
@@ -207,7 +208,7 @@
       </div>
       <div>
         <div class="frame"><div class="bar"><i></i><i></i><i></i><b>analytics and reports</b></div>
-          <img src="/assets/home/reports.webp" width="1800" height="1012" loading="lazy" alt="Testovex analytics page with pass rate, run trend and recent runs" /></div>
+          <img src="/assets/home/reports.webp" srcset="/assets/home/reports-640.webp 640w, /assets/home/reports-1200.webp 1200w, /assets/home/reports.webp 1800w" sizes="(max-width:700px) 100vw, 580px" width="1800" height="1012" loading="lazy" alt="Testovex analytics page with pass rate, run trend and recent runs" /></div>
         <p class="cap">Product screenshot with demo data.</p>
       </div>
     </div>
@@ -269,9 +270,9 @@
         <a class="nx-fbrand" href="/" aria-label="Testovex home">Testo<i>vex</i></a>
         <p>Testovex is no-code test automation for ACOE teams, powered by Playwright. Record, run and fix tests, with agents from authoring to release readiness.</p>
       </div>
-      <div><h4>Product</h4><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
-      <div><h4>Company</h4><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
-      <div><h4>Resources</h4><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
+      <div><p class="nx-fh">Product</p><a href="/platform">Platform</a><a href="/coverage">Coverage</a><a href="/agents">Agents</a><a href="/leaders">For Leaders</a></div>
+      <div><p class="nx-fh">Company</p><a href="/pricing">Pricing</a><a href="/roadmap">Roadmap &amp; FAQ</a><a href="mailto:hello@testovex.com">Contact us</a><a href="https://linkedin.com/company/testovex" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@testovex" target="_blank" rel="noopener">YouTube</a></div>
+      <div><p class="nx-fh">Resources</p><a href="https://app.testovex.com/docs/steps/">Step reference</a><a href="https://app.testovex.com/docs/cli/">CLI guide</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a></div>
     </div>
     <div class="nx-legal"><span>&copy; 2026 Puneet Kamboj &middot; Testovex. All rights reserved.</span><a href="mailto:hello@testovex.com">hello@testovex.com</a></div>
   </div>
@@ -297,7 +298,6 @@
 })();
 </script>
 
-<script src="/assets/shell.js?v=3" defer></script>
-<script src="/assets/chatbot.js?v=9" defer></script>
+<script src="/assets/shell.min.js?v=1" defer></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 html[data-theme="dark"]{
   --bg:#0B1020; --bg-alt:#0E1530; --surface:#121A36; --surface-2:#18214A;
   --line:rgba(255,255,255,.09); --line-strong:rgba(255,255,255,.16);
-  --text:#E8EBF7; --muted:#A2ABC8; --faint:#7882A3;
+  --text:#E8EBF7; --muted:#A2ABC8; --faint:#9AA3C0;
   --link:#A5B4FC; --btn-bg:#4F46E5; --btn-bg-h:#5B54F0; --btn-text:#fff;
   --ghost-bd:rgba(255,255,255,.22); --nav-bg:rgba(11,16,32,.82);
   --shadow:0 24px 60px -20px rgba(0,0,0,.6); --chip:rgba(99,102,241,.16); --chip-text:#C7D2FE;
@@ -17,7 +17,7 @@ html[data-theme="dark"]{
 html[data-theme="light"]{
   --bg:#FFFFFF; --bg-alt:#F5F7FB; --surface:#FFFFFF; --surface-2:#F5F7FB;
   --line:#E6E9F2; --line-strong:#D3D8E6;
-  --text:#0F172A; --muted:#51607B; --faint:#7B879F;
+  --text:#0F172A; --muted:#51607B; --faint:#566278;
   --link:#4338CA; --btn-bg:#4F46E5; --btn-bg-h:#4338CA; --btn-text:#fff;
   --ghost-bd:#CBD2E1; --nav-bg:rgba(255,255,255,.88);
   --shadow:0 24px 60px -24px rgba(30,41,90,.28); --chip:#EEF2FF; --chip-text:#3730A3;
@@ -204,3 +204,5 @@ section{padding:104px 0}
 .vid.on{cursor:default;box-shadow:var(--shadow)}.vid.on::after{display:none}
 .vsec:has(.vgrid.n1) .hd{margin-left:auto;margin-right:auto;text-align:center}
 .vsec:has(.vgrid.n1) .hd .sec-p{margin-left:auto;margin-right:auto}
+
+.vid .dur::after{content:attr(data-d)}
